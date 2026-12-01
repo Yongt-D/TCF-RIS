@@ -1,0 +1,91 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "weighted - pixens": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_refcoco_val.json:ref+lavt+xdetris_rcp|mean_logit_cal",
+   "diff_oIoU": 0.5734126919338056,
+   "ci95": [
+    0.31142790809512294,
+    0.8324422589847859
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.2412940191617325,
+   "ci95_mIoU": [
+    1.05667278209025,
+    1.4260484831281035
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  },
+  "weighted - within_ver": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|within_target_cal",
+   "diff_oIoU": 0.276040449883197,
+   "ci95": [
+    0.05570148711155826,
+    0.4994039594855978
+   ],
+   "p_le_0": 0.0095,
+   "diff_mIoU": 0.09702148024240663,
+   "ci95_mIoU": [
+    -0.018641257718036427,
+    0.2112792401703683
+   ],
+   "p_le_0_mIoU": 0.053,
+   "n_images": 1500
+  },
+  "weighted - refined": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json:own_refined",
+   "diff_oIoU": 2.245937406174092,
+   "ci95": [
+    1.7018522103910025,
+    2.8068143454215293
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.0555134269623507,
+   "ci95_mIoU": [
+    0.757230957251206,
+    1.3594918279175545
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  },
+  "weighted - host": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json:own_round1",
+   "diff_oIoU": 3.7462303222591475,
+   "ci95": [
+    3.2218020717370615,
+    4.282075729117351
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 3.554171701917044,
+   "ci95_mIoU": [
+    3.2453357319888294,
+    3.86104778121862
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  },
+  "weighted - atr_ver": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|chosen",
+   "diff_oIoU": 0.9409005295415995,
+   "ci95": [
+    0.5458567140642773,
+    1.3040235151879576
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 0.2100197626835755,
+   "ci95_mIoU": [
+    -0.005423733462684676,
+    0.41517174713958
+   ],
+   "p_le_0_mIoU": 0.0285,
+   "n_images": 1500
+  }
+ }
+}

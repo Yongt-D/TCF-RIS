@@ -1,0 +1,91 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "tcf - mean_logit_cal": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcocog_test.json:mean_logit_cal",
+   "diff_oIoU": 1.055137456186872,
+   "ci95": [
+    0.7398073221443361,
+    1.380772131841542
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.9176668548753077,
+   "ci95_mIoU": [
+    1.6959939792588337,
+    2.157011594790728
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  },
+  "tcf - staple": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcocog_test.json:staple",
+   "diff_oIoU": 5.386496527185103,
+   "ci95": [
+    4.715924130978646,
+    6.100413346909195
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 8.736758973297858,
+   "ci95_mIoU": [
+    8.22118161393188,
+    9.268056489499516
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  },
+  "tcf - ds_discount": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcocog_test.json:ds_discount",
+   "diff_oIoU": 0.8147352556246878,
+   "ci95": [
+    0.3870639250215996,
+    1.2379496479466943
+   ],
+   "p_le_0": 0.0005,
+   "diff_mIoU": 0.2832239658763875,
+   "ci95_mIoU": [
+    0.02436376415213444,
+    0.5393237757378131
+   ],
+   "p_le_0_mIoU": 0.0145,
+   "n_images": 2600
+  },
+  "tcf - conf_weighted": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcocog_test.json:conf_weighted",
+   "diff_oIoU": 0.9725395184462249,
+   "ci95": [
+    0.6935980092480601,
+    1.2781066066856326
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.4187977411618289,
+   "ci95_mIoU": [
+    1.214242447418002,
+    1.6326560438964253
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  },
+  "tcf - static_lr": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcocog_test.json:static_lr",
+   "diff_oIoU": 2.025178414711415,
+   "ci95": [
+    1.6072966004620177,
+    2.469813062380776
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 4.258471330742927,
+   "ci95_mIoU": [
+    3.927313653415013,
+    4.608658433820839
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  }
+ }
+}

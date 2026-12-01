@@ -1,0 +1,42 @@
+{
+ "refcoco/val": {
+  "n_images": 1500,
+  "in refcoco+ train": 0,
+  "in refcocog train": 918
+ },
+ "refcoco/testA": {
+  "n_images": 750,
+  "in refcoco+ train": 0,
+  "in refcocog train": 454
+ },
+ "refcoco/testB": {
+  "n_images": 750,
+  "in refcoco+ train": 0,
+  "in refcocog train": 488
+ },
+ "refcoco+/val": {
+  "n_images": 1500,
+  "in refcoco train": 0,
+  "in refcocog train": 918
+ },
+ "refcoco+/testA": {
+  "n_images": 750,
+  "in refcoco train": 0,
+  "in refcocog train": 454
+ },
+ "refcoco+/testB": {
+  "n_images": 750,
+  "in refcoco train": 0,
+  "in refcocog train": 488
+ },
+ "refcocog/val": {
+  "n_images": 1300,
+  "in refcoco train": 634,
+  "in refcoco+ train": 634
+ },
+ "refcocog/test": {
+  "n_images": 2600,
+  "in refcoco train": 1257,
+  "in refcoco+ train": 1257
+ }
+}

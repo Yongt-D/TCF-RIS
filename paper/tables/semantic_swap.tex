@@ -1,0 +1,13 @@
+\begin{tabular}{lccccc}
+\toprule
+Intervention setting (fixed masks, text $x_A \to x_B$) & Pairs / imgs & Verifier (pair / $B$, \%) & Arbiter top-1 (pair / $B$, \%) & Fused mask (pair / $B$, \%) & $\Delta w_B$ [95\% CI] \\
+\midrule
+Natural 3-model conflict, no-verifier (all) & 1,376 / 681 & -- & 0.0 & 0.0 & 0.000 \\
+Natural 3-model conflict, full TCF (all) & 1,376 / 681 & 59.7 / 84.5 & \textbf{40.3} / 55.6 & \textbf{22.8} / 37.8 & \textbf{+0.277} [0.258, 0.297] \\
+\quad Majority frozen on $A$ (2 vs.\ 1 headwind) & 956 / 564 & 69.5 / 87.7 & 45.0 / 49.4 & 25.0 / 27.9 & +0.300 [0.278, 0.323] \\
+\quad Balanced 1-vs-1 candidates & 270 / 163 & 34.8 / 73.7 & 33.3 / 59.3 & 22.6 / 45.2 & +0.266 [0.222, 0.311] \\
+\midrule
+Symmetric predicted-mask pairs, no-verifier & 2,490 / 1,256 & -- & 0.0 & -- & 0.000 \\
+Symmetric predicted-mask pairs, full TCF & 2,490 / 1,256 & -- & \textbf{88.6} / 94.1 & -- & \textbf{+0.647} [0.634, 0.660] \\
+\bottomrule
+\end{tabular}

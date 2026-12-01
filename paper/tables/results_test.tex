@@ -1,0 +1,43 @@
+\begin{tabular}{lccccc}
+\toprule
+Method & RefCOCO testA & RefCOCO testB & RefCOCO+ testA & RefCOCO+ testB & RefCOCOg test \\
+\midrule
+\multicolumn{6}{l}{\textit{oIoU}}\\
+Host: DETRIS-L & 78.29 & 73.20 & 73.32 & 60.26 & 68.04 \\
+Host + refinement & 79.74 & 74.24 & 74.89 & 61.17 & 69.22 \\
+LAVT (expert) & 75.73 & 68.67 & 68.35 & 54.97 & 62.24 \\
+DETRIS-L, other corpus (expert) & 71.27 & 58.34 & 66.65 & 50.39 & -- \\
+\addlinespace[2pt]
+Probability mean ($t$ from val) & 81.58 & 75.37 & 75.74 & 62.85 & 69.38 \\
+Calibrated-logit mean & 81.66 & 75.52 & 76.02 & 62.93 & 69.76 \\
+Majority vote & 81.32 & 75.04 & 75.44 & 62.23 & 65.56 \\
+STAPLE & 81.03 & 74.67 & 75.31 & 61.69 & 65.43 \\
+Dempster--Shafer, discounted & 81.61 & 75.54 & 75.96 & 62.85 & 70.00 \\
+Confidence-weighted mean & 81.70 & 75.67 & 76.22 & 63.16 & 69.84 \\
+Logistic stacking (static weights) & 81.54 & 75.48 & 76.05 & 62.53 & 68.79 \\
+\addlinespace[2pt]
+Hard selection & 80.73 & 75.32 & 75.28 & 62.32 & 70.06 \\
+Hard within-target fusion & 81.93 & 76.05 & 76.00 & 62.98 & 70.25 \\
+\addlinespace[2pt]
+TCF (ours) & \textbf{82.11} & \textbf{76.58} & \textbf{76.48} & \textbf{63.83} & \textbf{70.82} \\
+\midrule
+\multicolumn{6}{l}{\textit{mIoU}}\\
+Host: DETRIS-L & 78.97 & 75.23 & 75.38 & 64.77 & 70.18 \\
+Host + refinement & 81.52 & 77.25 & 77.91 & 66.59 & 72.99 \\
+LAVT (expert) & 76.92 & 70.96 & 70.99 & 59.25 & 63.66 \\
+DETRIS-L, other corpus (expert) & 73.82 & 62.77 & 70.53 & 55.58 & -- \\
+\addlinespace[2pt]
+Probability mean ($t$ from val) & 81.79 & 76.51 & 77.45 & 65.75 & 70.30 \\
+Calibrated-logit mean & 81.65 & 76.27 & 77.15 & 65.15 & 71.60 \\
+Majority vote & 81.53 & 76.14 & 76.93 & 64.62 & 63.85 \\
+STAPLE & 81.65 & 76.39 & 77.12 & 65.17 & 64.78 \\
+Dempster--Shafer, discounted & 81.84 & 76.74 & 77.32 & 65.25 & 73.23 \\
+Confidence-weighted mean & 81.81 & 76.61 & 77.44 & 65.82 & 72.10 \\
+Logistic stacking (static weights) & 81.43 & 75.92 & 76.67 & 63.97 & 69.26 \\
+\addlinespace[2pt]
+Hard selection & 82.19 & 77.93 & 78.37 & 67.47 & \textbf{73.56} \\
+Hard within-target fusion & 82.46 & 78.07 & 78.24 & 67.55 & 73.30 \\
+\addlinespace[2pt]
+TCF (ours) & \textbf{82.67} & \textbf{78.35} & \textbf{78.59} & \textbf{67.97} & 73.52 \\
+\bottomrule
+\end{tabular}

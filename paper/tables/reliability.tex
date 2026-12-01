@@ -1,0 +1,13 @@
+\begin{tabular}{lccccccc}
+\toprule
+Evidence & AUROC $\uparrow$ & AUROC (mixed) $\uparrow$ & AUROC (box dis.) $\uparrow$ & Identity / shape $\uparrow$ & ECE $\downarrow$ & Top-1 (mix / mix+dis, \%) $\uparrow$ & TCF oIoU / mIoU $\uparrow$ \\
+\midrule
+DES-$k$NN (CLIP space, $k=20$) & 0.679 & 0.634 & 0.639 & -- & -- & 74.3 / -- & 79.50 / 79.97 \\
+\midrule
+Confidence & 0.816 & 0.759 & 0.753 & 0.771 / 0.881 & 0.039 & 79.9 / 80.1 & 79.39 / 79.94 \\
+Agreement & 0.867 & 0.704 & 0.775 & 0.880 / 0.806 & \textbf{0.024} & 79.8 / 79.9 & 79.50 / 80.35 \\
+Verifier & 0.766 & 0.682 & 0.679 & 0.790 / 0.687 & 0.048 & 76.4 / 76.9 & 79.55 / 80.42 \\
+Confidence + agreement & 0.912 & 0.810 & 0.833 & 0.899 / \textbf{0.900} & 0.027 & 82.5 / 83.2 & 79.51 / 80.41 \\
+All three (TCF) & \textbf{0.917} & \textbf{0.833} & \textbf{0.847} & \textbf{0.908} / 0.898 & 0.027 & \textbf{83.4} / \textbf{84.1} & \textbf{79.82} / \textbf{80.84} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,36 @@
+{
+ "results": {
+  "host": {
+   "spec": "experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json:own_round1",
+   "n": 10834,
+   "oIoU": 76.0743939321864,
+   "wrong_target_%": 10.84548643160421,
+   "wrong_target_share_of_error_%": 52.47645298901136,
+   "mean_iou_of_correct": 0.8515454645284652
+  },
+  "refined": {
+   "spec": "experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json:own_refined",
+   "n": 10834,
+   "oIoU": 77.57468684827144,
+   "wrong_target_%": 10.605501199926158,
+   "wrong_target_share_of_error_%": 56.31556042401695,
+   "mean_iou_of_correct": 0.8759727476698724
+  },
+  "pixavg": {
+   "spec": "experiments/fusion_if/analysis/hyp_pixel_refcoco_val.json:ref+lavt+xdetris_rcp|mean_logit_cal",
+   "n": 10834,
+   "oIoU": 79.24721156251174,
+   "wrong_target_%": 10.365515968248108,
+   "wrong_target_share_of_error_%": 50.15824528667999,
+   "mean_iou_of_correct": 0.8710424876327097
+  },
+  "tcf": {
+   "spec": "experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv",
+   "n": 10834,
+   "oIoU": 79.82062425444553,
+   "wrong_target_%": 9.091748200110763,
+   "wrong_target_share_of_error_%": 49.94449285047051,
+   "mean_iou_of_correct": 0.8748980708987367
+  }
+ }
+}

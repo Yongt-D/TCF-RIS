@@ -1,0 +1,195 @@
+{
+ "model": "DETRIS-L (refcoco checkpoint)",
+ "batch": 1,
+ "note": "text encoder included (runs inside Fusion)",
+ "sizes": {
+  "224": {
+   "tokens": 256,
+   "gflops": 190.256346112,
+   "parts": {
+    "backbone_fusion": 167.059484672,
+    "neck_decoder_proj": 23.19686144
+   },
+   "out_res": [
+    64,
+    64
+   ]
+  },
+  "252": {
+   "tokens": 324,
+   "gflops": 241.92147967999998,
+   "parts": {
+    "backbone_fusion": 212.443394048,
+    "neck_decoder_proj": 29.478085632
+   },
+   "out_res": [
+    72,
+    72
+   ]
+  },
+  "280": {
+   "tokens": 400,
+   "gflops": 300.807943168,
+   "parts": {
+    "backbone_fusion": 264.242425856,
+    "neck_decoder_proj": 36.565517312
+   },
+   "out_res": [
+    80,
+    80
+   ]
+  },
+  "448": {
+   "tokens": 1024,
+   "gflops": 829.91968768,
+   "parts": {
+    "backbone_fusion": 732.478926848,
+    "neck_decoder_proj": 97.440760832
+   },
+   "out_res": [
+    128,
+    128
+   ]
+  },
+  "476": {
+   "tokens": 1156,
+   "gflops": 952.270246912,
+   "parts": {
+    "backbone_fusion": 841.338908672,
+    "neck_decoder_proj": 110.93133824
+   },
+   "out_res": [
+    136,
+    136
+   ]
+  },
+  "490": {
+   "tokens": 1225,
+   "gflops": 1017.674810368,
+   "parts": {
+    "backbone_fusion": 899.606368256,
+    "neck_decoder_proj": 118.068442112
+   },
+   "out_res": [
+    140,
+    140
+   ]
+  },
+  "504": {
+   "tokens": 1296,
+   "gflops": 1086.013371392,
+   "parts": {
+    "backbone_fusion": 960.539881472,
+    "neck_decoder_proj": 125.47348992
+   },
+   "out_res": [
+    144,
+    144
+   ]
+  },
+  "518": {
+   "tokens": 1369,
+   "gflops": 1157.37491968,
+   "parts": {
+    "backbone_fusion": 1024.223203328,
+    "neck_decoder_proj": 133.151716352
+   },
+   "out_res": [
+    148,
+    148
+   ]
+  },
+  "588": {
+   "tokens": 1764,
+   "gflops": 1562.8175820800002,
+   "parts": {
+    "backbone_fusion": 1386.983518208,
+    "neck_decoder_proj": 175.834063872
+   },
+   "out_res": [
+    168,
+    168
+   ]
+  },
+  "602": {
+   "tokens": 1849,
+   "gflops": 1654.3262156800001,
+   "parts": {
+    "backbone_fusion": 1469.056667648,
+    "neck_decoder_proj": 185.269548032
+   },
+   "out_res": [
+    172,
+    172
+   ]
+  },
+  "616": {
+   "tokens": 1936,
+   "gflops": 1749.550953472,
+   "parts": {
+    "backbone_fusion": 1554.531971072,
+    "neck_decoder_proj": 195.0189824
+   },
+   "out_res": [
+    176,
+    176
+   ]
+  },
+  "630": {
+   "tokens": 2025,
+   "gflops": 1848.600839168,
+   "parts": {
+    "backbone_fusion": 1643.512057856,
+    "neck_decoder_proj": 205.088781312
+   },
+   "out_res": [
+    180,
+    180
+   ]
+  }
+ },
+ "weights": {
+  "checkpoint": "$DETRIS_ROOT/checkpoints/lagre_refcoco.pth",
+  "sha256": "c623b640a86968fdd286d501b758a41ddce682545eb71ff2963e32cea07c0318",
+  "config": "config/refcoco/DETRIS_large.yaml",
+  "source": "github.com/jiaqihuang01/DETRIS, huggingface.co/thuteam/DETRIS (official weights)"
+ },
+ "provenance": {
+  "command": [
+   "python",
+   "experiments/fusion_if/detris_flops.py"
+  ],
+  "host": "gpu-host-1",
+  "platform": "Linux-x86_64",
+  "python": "3.10.18",
+  "recorded": "2026-11-28 00:31:59 +0800",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "gpu": null,
+  "torchvision": "0.23.0+cu128",
+  "open_clip": "3.3.0",
+  "numpy": "1.26.4"
+ },
+ "provenance_extra_sizes": {
+  "commit": "00ca024bafd66f058a7aef5874d25919993a73dc",
+  "dirty": false,
+  "command": [
+   "python",
+   "experiments/fusion_if/detris_flops.py",
+   "--sizes",
+   "448,588,602,616,630"
+  ],
+  "host": "gpu-host-1",
+  "platform": "Linux-x86_64",
+  "python": "3.10.18",
+  "recorded": "2026-11-28 10:16:16 +0800",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torchvision": "0.23.0+cu128",
+  "open_clip": "3.3.0",
+  "numpy": "1.26.4"
+ }
+}

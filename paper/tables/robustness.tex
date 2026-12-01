@@ -1,0 +1,12 @@
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{RefCOCO val} & \multicolumn{3}{c}{RefCOCO+ val}\\ \cmidrule(lr){2-4}\cmidrule(lr){5-7} Method & 3 sources & + weak source & $\Delta$ & 3 sources & + weak source & $\Delta$ \\
+\midrule
+Calibrated-logit mean & 79.25 & 78.55 & $-$0.70 & 70.58 & 69.47 & $-$1.10 \\
+STAPLE & 78.79 & 77.21 & $-$1.58 & 69.65 & 67.80 & $-$1.84 \\
+Dempster--Shafer, discounted & 79.34 & 79.34 & +0.01 & 70.48 & 70.39 & $-$0.09 \\
+Confidence-weighted mean & 79.37 & 78.74 & $-$0.63 & 70.76 & 69.67 & $-$1.09 \\
+Logistic stacking & 79.14 & 79.27 & +0.13 & 70.27 & 70.45 & +0.18 \\
+TCF (ours) & \textbf{79.82} & \textbf{79.74} & $-$0.08 & \textbf{71.30} & \textbf{70.68} & $-$0.62 \\
+\bottomrule
+\end{tabular}

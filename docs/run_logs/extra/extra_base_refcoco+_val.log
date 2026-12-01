@@ -1,0 +1,12 @@
+sentence 0/10758
+sentence 2000/10758
+sentence 4000/10758
+sentence 6000/10758
+sentence 8000/10758
+sentence 10000/10758
+static_lr       oIoU 70.27 mIoU 71.19 P@0.5 80.26 P@0.7 73.97 P@0.9 39.48
+ds_discount     oIoU 70.48 mIoU 72.27 P@0.5 80.94 P@0.7 75.47 P@0.9 40.66
+staple          oIoU 69.65 mIoU 72.21 P@0.5 80.74 P@0.7 75.53 P@0.9 40.38
+conf_weighted   oIoU 70.76 mIoU 72.49 P@0.5 81.57 P@0.7 75.55 P@0.9 39.13
+mean_logit_cal  oIoU 70.58 mIoU 72.04 P@0.5 81.03 P@0.7 74.92 P@0.9 38.60
+wrote experiments/fusion_if/analysis/hyp_fusionbase_refcoco+_val.json

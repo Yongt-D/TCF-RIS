@@ -1,0 +1,40 @@
+{
+ "dataset": "refcoco",
+ "split": "val",
+ "n_expressions": 10834,
+ "mixed_outcome_share_%": 24.49695403359793,
+ "box_disagree_share_%": 24.3123500092302,
+ "overlap_between_definitions_%": 53.94468704512373,
+ "variants": {
+  "confonly": {
+   "auroc_all": 0.8160195675981754,
+   "auroc_mixed_outcome": 0.7592924215795058,
+   "auroc_box_disagree": 0.7527653701275162,
+   "ece": 0.038824559864294485
+  },
+  "agreeonly": {
+   "auroc_all": 0.8667950635359735,
+   "auroc_mixed_outcome": 0.704104479666961,
+   "auroc_box_disagree": 0.7746326331460459,
+   "ece": 0.02428620125114992
+  },
+  "veronly": {
+   "auroc_all": 0.7656665405154893,
+   "auroc_mixed_outcome": 0.6816771497298917,
+   "auroc_box_disagree": 0.6785755806806477,
+   "ece": 0.0484852096559948
+  },
+  "nover": {
+   "auroc_all": 0.9122086403123648,
+   "auroc_mixed_outcome": 0.809597324024654,
+   "auroc_box_disagree": 0.8331125413837783,
+   "ece": 0.027471732928129072
+  },
+  "full": {
+   "auroc_all": 0.9170903211801318,
+   "auroc_mixed_outcome": 0.8330647854927148,
+   "auroc_box_disagree": 0.8467830503970594,
+   "ece": 0.02681955610860784
+  }
+ }
+}

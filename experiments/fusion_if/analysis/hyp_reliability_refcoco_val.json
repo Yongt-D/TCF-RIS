@@ -1,0 +1,51 @@
+{
+ "names": [
+  "own",
+  "lavt",
+  "xdetris_rcp"
+ ],
+ "n_expressions": 10834,
+ "disagreement_share_%": 24.49695403359793,
+ "variants": {
+  "confonly": {
+   "choice": "experiments/fusion_if/analysis/hyp_choice_x_confonly.json",
+   "auroc_all": 0.8160195675981754,
+   "auroc_disagree": 0.7592924215795058,
+   "ece": 0.038824559864294485,
+   "brier": 0.09737138808582306,
+   "top_target_acc_%": 94.81127474885399
+  },
+  "agreeonly": {
+   "choice": "experiments/fusion_if/analysis/hyp_choice_x_agreeonly.json",
+   "auroc_all": 0.8667950635359735,
+   "auroc_disagree": 0.704104479666961,
+   "ece": 0.02428620125114992,
+   "brier": 0.08898916234909346,
+   "top_target_acc_%": 94.77226177704087
+  },
+  "veronly": {
+   "choice": "experiments/fusion_if/analysis/hyp_choice_x_veronly.json",
+   "auroc_all": 0.7656665405154893,
+   "auroc_disagree": 0.6816771497298917,
+   "ece": 0.0484852096559948,
+   "brier": 0.10286890922830956,
+   "top_target_acc_%": 93.88471666829221
+  },
+  "nover": {
+   "choice": "experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json",
+   "auroc_all": 0.9122086403123648,
+   "auroc_disagree": 0.809597324024654,
+   "ece": 0.027471732928129072,
+   "brier": 0.07537908656238147,
+   "top_target_acc_%": 95.48424851263046
+  },
+  "full": {
+   "choice": "experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_ver_refcoco_val.json",
+   "auroc_all": 0.9170903211801318,
+   "auroc_disagree": 0.8330647854927148,
+   "ece": 0.02681955610860784,
+   "brier": 0.0717909008517075,
+   "top_target_acc_%": 95.71832634350922
+  }
+ }
+}

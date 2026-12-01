@@ -1,0 +1,12 @@
+\begin{tabular}{lcccc}
+\toprule
+Pre-specified criterion & RefCOCO testA & RefCOCO testB & RefCOCO+ testA & RefCOCO+ testB \\
+\midrule
+TCF $-$ host $\ge$ 2.0 oIoU & +3.82 \checkmark & +3.38 \checkmark & +3.16 \checkmark & +3.57 \checkmark \\
+TCF $-$ refined host $\ge$ 1.0 oIoU & +2.36 \checkmark & +2.33 \checkmark & +1.60 \checkmark & +2.66 \checkmark \\
+TCF $-$ calibrated mean $>$ 0 oIoU & +0.45 \checkmark & +1.05 \checkmark & +0.46 \checkmark & +0.90 \checkmark \\
+TCF $-$ calibrated mean $\ge$ 0.5 mIoU & +1.01 \checkmark & +2.08 \checkmark & +1.43 \checkmark & +2.82 \checkmark \\
+\midrule
+\textbf{Pooled TCF $-$ calibrated mean $\ge$ 0.3 oIoU, CI excludes 0} & \multicolumn{4}{c}{\textbf{+0.66 [0.41, 0.92] \checkmark}} \\
+\bottomrule
+\end{tabular}

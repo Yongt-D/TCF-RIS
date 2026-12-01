@@ -1,0 +1,287 @@
+{
+ "_about": "Published single-model RIS results used as context in the TCF paper. Every number is transcribed from the method's own peer-reviewed paper (CVF open-access or AAAI/arXiv copy of the same paper) or, where stated, from the authors' official repository; each entry records table and page. Splits: RefCOCO and RefCOCO+ UNC val/testA/testB, RefCOCOg UMD val/test. Selection rule: peer-reviewed, official public code repository (checked via the GitHub API on 2026-11-30, analysis in repo_check.json), single-dataset training unless marked extra_data. Metric resolution: oIoU = cumulative intersection over cumulative union (also called cIoU); mIoU = mean of per-expression IoU. Where a paper's label is ambiguous, the metric was resolved from the official evaluation code.",
+ "transcribed": "2026-11-30, from page renderings of the PDFs; DETRIS checked against the official AAAI-25 PDF",
+ "methods": [
+  {
+   "key": "wang2022cris",
+   "name": "CRIS",
+   "venue": "CVPR 2022",
+   "backbone": "CLIP ResNet-101",
+   "repo": "https://github.com/DerrickWang005/CRIS.pytorch",
+   "weights_released": false,
+   "extra_data": false,
+   "source": "Table 2, p. 7 (printed CVF page 11692); row 'CRIS (Ours) ResNet-101'",
+   "metric_note": "The paper reports 'IoU'; the official code (engine/engine.py, inference) averages per-sample IoU, so the numbers are mIoU. Several later papers list them as oIoU.",
+   "mIoU": {
+    "refcoco": [
+     70.47,
+     73.18,
+     66.1
+    ],
+    "refcoco+": [
+     62.27,
+     68.08,
+     53.68
+    ],
+    "refcocog": [
+     59.87,
+     60.36
+    ]
+   },
+   "oIoU": null
+  },
+  {
+   "key": "yang2022lavt",
+   "name": "LAVT",
+   "venue": "CVPR 2022",
+   "backbone": "Swin-B",
+   "repo": "https://github.com/yz93/LAVT-RIS",
+   "weights_released": true,
+   "extra_data": false,
+   "source": "Table 1, p. 6 (printed CVF page 18160): overall IoU; mIoU only for RefCOCO val (Table 2, 74.46)",
+   "oIoU": {
+    "refcoco": [
+     72.73,
+     75.82,
+     68.79
+    ],
+    "refcoco+": [
+     62.14,
+     68.38,
+     55.1
+    ],
+    "refcocog": [
+     61.24,
+     62.09
+    ]
+   },
+   "mIoU": {
+    "refcoco": [
+     74.46,
+     null,
+     null
+    ],
+    "refcoco+": [
+     null,
+     null,
+     null
+    ],
+    "refcocog": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "key": "liu2023gres",
+   "name": "ReLA",
+   "venue": "CVPR 2023",
+   "backbone": "Swin-B",
+   "repo": "https://github.com/henghuiding/ReLA",
+   "weights_released": true,
+   "extra_data": false,
+   "source": "Table 7 (classic RES, cIoU), p. 8 (printed CVF page 23599); trained only on the RES datasets",
+   "oIoU": {
+    "refcoco": [
+     73.82,
+     76.48,
+     70.18
+    ],
+    "refcoco+": [
+     66.04,
+     71.02,
+     57.65
+    ],
+    "refcocog": [
+     65.0,
+     65.97
+    ]
+   },
+   "mIoU": null
+  },
+  {
+   "key": "tang2023cgformer",
+   "name": "CGFormer",
+   "venue": "CVPR 2023",
+   "backbone": "Swin-B",
+   "repo": "https://github.com/SooLab/CGFormer",
+   "weights_released": true,
+   "extra_data": false,
+   "source": "Table 1, p. 6 (printed CVF page 23575); mIoU and oIoU blocks",
+   "oIoU": {
+    "refcoco": [
+     74.75,
+     77.3,
+     70.64
+    ],
+    "refcoco+": [
+     64.54,
+     71.0,
+     57.14
+    ],
+    "refcocog": [
+     64.68,
+     65.09
+    ]
+   },
+   "mIoU": {
+    "refcoco": [
+     76.93,
+     78.7,
+     73.32
+    ],
+    "refcoco+": [
+     68.56,
+     73.76,
+     61.72
+    ],
+    "refcocog": [
+     67.57,
+     67.83
+    ]
+   }
+  },
+  {
+   "key": "chng2024magnet",
+   "name": "MagNet",
+   "venue": "CVPR 2024",
+   "backbone": "Swin-B",
+   "repo": "https://github.com/yxchng/mask-grounding",
+   "weights_released": true,
+   "extra_data": false,
+   "source": "Table 1 (single-dataset block, oIoU), p. 6 (printed CVF page 26578); mIoU only for RefCOCO val (Table 2, 77.43)",
+   "oIoU": {
+    "refcoco": [
+     75.24,
+     78.24,
+     71.05
+    ],
+    "refcoco+": [
+     66.16,
+     71.32,
+     58.14
+    ],
+    "refcocog": [
+     65.36,
+     66.03
+    ]
+   },
+   "mIoU": {
+    "refcoco": [
+     77.43,
+     null,
+     null
+    ],
+    "refcoco+": [
+     null,
+     null,
+     null
+    ],
+    "refcocog": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "key": "huang2025detris",
+   "name": "DETRIS-L",
+   "venue": "AAAI 2025",
+   "backbone": "DINOv2-L / CLIP text",
+   "repo": "https://github.com/jiaqihuang01/DETRIS",
+   "weights_released": true,
+   "extra_data": false,
+   "source": "mIoU: AAAI-25 proceedings, Table 1, p. 3657 ('IoU'; verified against the official AAAI PDF on 2026-11-30, identical to arXiv 2501.08580 Table 1 and to the README mIoU table). oIoU: official repository README, 'The oIoU result' table (accessed 2026-11-30); the AAAI paper reports no oIoU. The rows marked * (mixed RefCOCO/+/g training) are not used.",
+   "metric_note": "The paper's comparison table mixes mIoU (CRIS, ETRIS, DETRIS) with oIoU (LAVT, ReLA, CGFormer, MagNet) in one 'IoU' column; the README separates them.",
+   "oIoU": {
+    "refcoco": [
+     76.1,
+     78.3,
+     73.2
+    ],
+    "refcoco+": [
+     67.9,
+     73.3,
+     60.2
+    ],
+    "refcocog": [
+     66.8,
+     68.0
+    ]
+   },
+   "mIoU": {
+    "refcoco": [
+     77.3,
+     79.0,
+     75.2
+    ],
+    "refcoco+": [
+     70.8,
+     75.3,
+     64.7
+    ],
+    "refcocog": [
+     69.3,
+     70.2
+    ]
+   }
+  },
+  {
+   "key": "liu2023polyformer",
+   "name": "PolyFormer-L",
+   "venue": "CVPR 2023",
+   "backbone": "Swin-L",
+   "repo": "https://github.com/amazon-science/polygon-transformer",
+   "weights_released": true,
+   "extra_data": true,
+   "source": "Table 1, p. 6 (printed CVF page 18658); oIoU and mIoU blocks, row PolyFormer-L",
+   "metric_note": "Pre-trained on Visual Genome, RefCOCO/+/g and Flickr30k Entities and fine-tuned on the union of the RefCOCO-family training sets with all validation and test images removed (Section 4.2 of the paper): extra training data.",
+   "oIoU": {
+    "refcoco": [
+     75.96,
+     78.29,
+     73.25
+    ],
+    "refcoco+": [
+     69.33,
+     74.56,
+     61.87
+    ],
+    "refcocog": [
+     69.2,
+     70.19
+    ]
+   },
+   "mIoU": {
+    "refcoco": [
+     76.94,
+     78.49,
+     74.83
+    ],
+    "refcoco+": [
+     72.15,
+     75.71,
+     66.73
+    ],
+    "refcocog": [
+     71.15,
+     71.17
+    ]
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "name": "ETRIS (ICCV 2023)",
+   "reason": "Table 1 is captioned oIoU, but the official code (kkakkkka/ETRIS, engine/engine.py) averages per-sample IoU (mIoU) and the table compares directly with CRIS's mIoU numbers; the metric cannot be resolved without re-evaluation. Its successor DETRIS (same group) is included."
+  },
+  {
+   "name": "BarLeRIa (ICLR 2024)",
+   "reason": "Code released, but no trained weights mentioned in the README; not needed given the reference limit."
+  },
+  {
+   "name": "ReMamber (ECCV 2024), DMMI (ICCV 2023), CARIS (ACM MM 2023), VLT, SeqTR",
+   "reason": "Public code; left out only to stay within the journal's 50-reference limit."
+  }
+ ]
+}

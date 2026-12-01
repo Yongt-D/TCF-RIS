@@ -1,0 +1,171 @@
+{
+ "dataset": "refcoco",
+ "split": "val",
+ "own": "refiner_refcoco_s7_val_per_sentence.json:pred",
+ "experts": [
+  "lavt=experiments/fusion_if/results_lavt/LAVT_boxes_refcoco_val.json",
+  "xdetris_rcp=experiments/fusion_if/results_detris/DETRISx_boxes_refcoco+_on_refcoco_val.json"
+ ],
+ "specs": [
+  "host=experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json:own_round1",
+  "refined=experiments/fusion_if/analysis/hyp_choice_dev_lavt_xdetris_rcp_refcoco_val.json:own_refined",
+  "pixavg=experiments/fusion_if/analysis/hyp_pixel_refcoco_val.json:ref+lavt+xdetris_rcp|mean_logit_cal",
+  "select=experiments/fusion_if/analysis/hyp_pixel_ver_refcoco_val.json:select|chosen",
+  "within=experiments/fusion_if/analysis/hyp_pixel_ver_refcoco_val.json:select|within_target_cal",
+  "tcf=experiments/fusion_if/analysis/hyp_pixel_weighted_ver_refcoco_val.json:select|weighted_cv"
+ ],
+ "patterns": {
+  "all_agree": {
+   "share_%": 75.6876499907698,
+   "n": 8200,
+   "first_spec_wrong_%": 5.01219512195122,
+   "share_of_first_spec_error_%": 58.79896912485351,
+   "methods": {
+    "host": {
+     "oIoU": 82.18499203717437,
+     "mIoU": 82.36633289755333,
+     "P@0.5": 94.98780487804878
+    },
+    "refined": {
+     "oIoU": 83.91561678356403,
+     "mIoU": 84.86409724088672,
+     "P@0.5": 95.14634146341463
+    },
+    "pixavg": {
+     "oIoU": 84.66847000589905,
+     "mIoU": 85.07403382858294,
+     "P@0.5": 95.6219512195122
+    },
+    "select": {
+     "oIoU": 83.91823995807626,
+     "mIoU": 84.8668969720045,
+     "P@0.5": 95.14634146341463
+    },
+    "within": {
+     "oIoU": 84.66847000589905,
+     "mIoU": 85.07403382858294,
+     "P@0.5": 95.6219512195122
+    },
+    "tcf": {
+     "oIoU": 84.74239627740477,
+     "mIoU": 85.2166966356672,
+     "P@0.5": 95.74390243902438
+    }
+   }
+  },
+  "all_differ": {
+   "share_%": 2.962894591102086,
+   "n": 321,
+   "first_spec_wrong_%": 55.7632398753894,
+   "share_of_first_spec_error_%": 7.580772795204339,
+   "methods": {
+    "host": {
+     "oIoU": 27.873295456298752,
+     "mIoU": 38.68419562446618,
+     "P@0.5": 44.23676012461059
+    },
+    "refined": {
+     "oIoU": 29.203768859836554,
+     "mIoU": 41.80599639973076,
+     "P@0.5": 46.10591900311526
+    },
+    "pixavg": {
+     "oIoU": 26.56837007723706,
+     "mIoU": 32.786607520284214,
+     "P@0.5": 33.33333333333333
+    },
+    "select": {
+     "oIoU": 39.18039669925081,
+     "mIoU": 49.453372784744566,
+     "P@0.5": 55.7632398753894
+    },
+    "within": {
+     "oIoU": 39.18039669925081,
+     "mIoU": 49.453372784744566,
+     "P@0.5": 55.7632398753894
+    },
+    "tcf": {
+     "oIoU": 40.31111861501677,
+     "mIoU": 48.00467143419591,
+     "P@0.5": 52.95950155763239
+    }
+   }
+  },
+  "experts_vs_host": {
+   "share_%": 2.6121469448033965,
+   "n": 283,
+   "first_spec_wrong_%": 62.544169611307424,
+   "share_of_first_spec_error_%": 8.33522062904484,
+   "methods": {
+    "host": {
+     "oIoU": 23.79969603962006,
+     "mIoU": 35.71858762162742,
+     "P@0.5": 37.455830388692576
+    },
+    "refined": {
+     "oIoU": 24.87139678142922,
+     "mIoU": 37.50323769158514,
+     "P@0.5": 38.515901060070675
+    },
+    "pixavg": {
+     "oIoU": 47.524063372186006,
+     "mIoU": 52.15691148324906,
+     "P@0.5": 58.303886925795055
+    },
+    "select": {
+     "oIoU": 50.69360691972806,
+     "mIoU": 57.32750313151336,
+     "P@0.5": 64.66431095406361
+    },
+    "within": {
+     "oIoU": 51.14813716516606,
+     "mIoU": 57.016533644566024,
+     "P@0.5": 62.544169611307424
+    },
+    "tcf": {
+     "oIoU": 52.6572220477962,
+     "mIoU": 58.67451486890661,
+     "P@0.5": 66.43109540636041
+    }
+   }
+  },
+  "host_with_one": {
+   "share_%": 18.737308473324717,
+   "n": 2030,
+   "first_spec_wrong_%": 20.098522167487683,
+   "share_of_first_spec_error_%": 25.285037450897313,
+   "methods": {
+    "host": {
+     "oIoU": 61.95468464281936,
+     "mIoU": 68.66748073512183,
+     "P@0.5": 79.90147783251231
+    },
+    "refined": {
+     "oIoU": 63.1749979451686,
+     "mIoU": 71.17075271387424,
+     "P@0.5": 80.09852216748769
+    },
+    "pixavg": {
+     "oIoU": 62.46308569468183,
+     "mIoU": 68.71459862139355,
+     "P@0.5": 78.7192118226601
+    },
+    "select": {
+     "oIoU": 64.18897862408514,
+     "mIoU": 71.69885400675172,
+     "P@0.5": 80.54187192118226
+    },
+    "within": {
+     "oIoU": 64.40949877764568,
+     "mIoU": 71.50856116578149,
+     "P@0.5": 80.78817733990148
+    },
+    "tcf": {
+     "oIoU": 64.44742860701909,
+     "mIoU": 71.44802921794555,
+     "P@0.5": 80.78817733990148
+    }
+   }
+  }
+ }
+}

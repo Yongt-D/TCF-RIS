@@ -1,0 +1,20 @@
+GPU memory cap 9.9 GiB (free 11.4 - margin 1.5)
+$DETRIS_ROOT/model/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+$DETRIS_ROOT/model/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+$DETRIS_ROOT/model/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+$DETRIS_ROOT/model/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+$DETRIS_ROOT/model/dinov2/layers/block.py:36: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+$DETRIS_ROOT/model/dinov2/layers/block.py:41: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+    eval pred ref 0/1810
+$CONDA_PREFIX/lib/python3.10/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4322.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+    eval pred ref 500/1810
+    eval pred ref 1000/1810
+    eval pred ref 1500/1810
+[DETRIS-Refiner eval refcoco testB] refiner_refcoco_s7 pred: round1=0.7319 final=0.7424

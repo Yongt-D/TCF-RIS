@@ -1,0 +1,74 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "tcf - pixavg": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json:ref+lavt+xdetris_rc|mean_logit_cal",
+   "diff_oIoU": 0.8997282094157066,
+   "ci95": [
+    0.34930728189919963,
+    1.468060613569454
+   ],
+   "p_le_0": 0.0005,
+   "diff_mIoU": 2.8176426229958356,
+   "ci95_mIoU": [
+    2.3961463923166475,
+    3.2612938493519277
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 750
+  },
+  "tcf - refined": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcoco+_testB.json:own_refined",
+   "diff_oIoU": 2.659758698398207,
+   "ci95": [
+    1.6985794192778638,
+    3.7240468149721844
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.384380834249083,
+   "ci95_mIoU": [
+    0.7425337440833579,
+    2.040681507904673
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 750
+  },
+  "tcf - host": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcoco+_testB.json:own_round1",
+   "diff_oIoU": 3.5660420095586565,
+   "ci95": [
+    2.5358031487031156,
+    4.534706906425591
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 3.198736215802125,
+   "ci95_mIoU": [
+    2.494912863963652,
+    3.8420824756756966
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 750
+  },
+  "tcf - within": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json:select|within_target_cal",
+   "diff_oIoU": 0.8445964544449125,
+   "ci95": [
+    0.5117231275916804,
+    1.1888723959250938
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 0.4217838360635052,
+   "ci95_mIoU": [
+    0.15257196269769221,
+    0.68206259748748
+   ],
+   "p_le_0_mIoU": 0.0005,
+   "n_images": 750
+  }
+ }
+}

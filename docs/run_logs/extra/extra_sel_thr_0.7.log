@@ -1,0 +1,24 @@
+ref 0/3811
+ref 500/3811
+ref 1000/3811
+ref 1500/3811
+ref 2000/3811
+ref 2500/3811
+ref 3000/3811
+ref 3500/3811
+own|own                                       oIoU 76.08 mIoU 77.29 P@0.5 89.15 P@0.7 82.86 P@0.9 29.71 fixed_% 0.00 broken_% 0.00
+ref|own                                       oIoU 77.58 mIoU 79.79 P@0.5 89.39 P@0.7 84.31 P@0.9 46.37 fixed_% 7.74 broken_% 0.66
+lavt|own                                      oIoU 72.67 mIoU 74.49 P@0.5 84.47 P@0.7 75.27 P@0.9 34.52 fixed_% 32.40 broken_% 9.19
+xdetris_rcp|own                                     oIoU 66.21 mIoU 69.48 P@0.5 79.48 P@0.7 73.16 P@0.9 25.55 fixed_% 35.12 broken_% 15.12
+select|chosen                                 oIoU 79.11 mIoU 80.73 P@0.5 90.60 P@0.7 85.28 P@0.9 46.63 fixed_% 27.55 broken_% 1.72
+select|within_target_cal                      oIoU 79.53 mIoU 80.87 P@0.5 90.77 P@0.7 85.53 P@0.9 46.20 fixed_% 30.27 broken_% 1.86
+select|within_target_cal_switch_only          oIoU 79.20 mIoU 80.76 P@0.5 90.61 P@0.7 85.30 P@0.9 46.70 fixed_% 27.64 broken_% 1.72
+select|weighted@0                             oIoU 79.25 mIoU 79.60 P@0.5 89.63 P@0.7 83.79 P@0.9 43.65 fixed_% 22.28 broken_% 2.16
+select|weighted@0.5                           oIoU 79.76 mIoU 80.48 P@0.5 90.49 P@0.7 84.90 P@0.9 45.35 fixed_% 26.53 broken_% 1.72
+select|weighted@1                             oIoU 79.85 mIoU 80.75 P@0.5 90.72 P@0.7 85.33 P@0.9 45.88 fixed_% 27.21 broken_% 1.54
+select|weighted@2                             oIoU 79.85 mIoU 80.90 P@0.5 90.84 P@0.7 85.64 P@0.9 46.28 fixed_% 28.23 broken_% 1.53
+select|weighted@4                             oIoU 79.77 mIoU 81.00 P@0.5 90.95 P@0.7 85.80 P@0.9 46.45 fixed_% 29.34 broken_% 1.55
+select|weighted@8                             oIoU 79.65 mIoU 80.98 P@0.5 90.84 P@0.7 85.79 P@0.9 46.50 fixed_% 29.93 broken_% 1.74
+select|weighted@16                            oIoU 79.55 mIoU 80.95 P@0.5 90.66 P@0.7 85.78 P@0.9 46.58 fixed_% 30.02 broken_% 1.96
+select|weighted_cv                            oIoU 79.83 mIoU 80.83 P@0.5 90.82 P@0.7 85.52 P@0.9 46.10 fixed_% 28.06 broken_% 1.54
+wrote experiments/fusion_if/analysis/hyp_pixel_x_thr_0.7.json

@@ -1,0 +1,38 @@
+{
+ "note": "Attribution of the COCO photographs shown in the paper (Fig. 1, Fig. 4, graphical abstract); title, author and licence as shown on the Flickr photo page.",
+ "accessed": "2026-11-30",
+ "photos": {
+  "3979271305": {
+   "title": "IMG_5961",
+   "author": "kirybabe",
+   "flickr_user": "kirybabe",
+   "url": "https://www.flickr.com/photos/kiry/3979271305/",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "4028536460": {
+   "title": "NYC 011",
+   "author": "momentcaptured1",
+   "flickr_user": "momentcaptured1",
+   "url": "https://www.flickr.com/photos/pat_ossa/4028536460/",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "3881622132": {
+   "title": "Laptop brigade",
+   "author": "FabLab Den Haag",
+   "flickr_user": "CabFabLab",
+   "url": "https://www.flickr.com/photos/cabfablab/3881622132/",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "9370853284": {
+   "title": "You can have those bananas...",
+   "author": "whatleydude",
+   "flickr_user": "whatleydude",
+   "url": "https://www.flickr.com/photos/whatleydude/9370853284/",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ }
+}

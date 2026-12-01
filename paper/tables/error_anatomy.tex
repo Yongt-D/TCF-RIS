@@ -1,0 +1,20 @@
+\begin{tabular}{lccccc}
+\toprule
+Host round-1 error subtype (IoU $<0.5$) & $n$ & \% low-IoU & \% err.\ mass & Repairs (avg / TCF) & TCF $-$ avg (oIoU) \\
+\midrule
+Other COCO instance, same cat.\ (IoU $\ge 0.5$) & 602 & 51.2 & 32.0 & 101 / 143 & +3.21 \\
+Other COCO instance, diff.\ cat.\ (IoU $\ge 0.5$) & 91 & 7.7 & 5.5 & 16 / 22 & +5.78 \\
+Other object, disjoint ($<$20\% GT recall) & 94 & 8.0 & 3.3 & 16 / 32 & +7.38 \\
+Unannotated background ($<$20\% GT recall) & 61 & 5.2 & 2.2 & 6 / 15 & +4.43 \\
+Empty prediction & 4 & 0.3 & 0.0 & 0 / 0 & -- \\
+\midrule
+\textbf{Subtotal: wrong / non-target} & 852 & 72.4 & 43.0 & 139 / 212 & +3.98 [2.59, 5.49] \\
+\addlinespace[2pt]
+Same object, merged / spillover ($\ge$50\% recall) & 199 & 16.9 & 5.0 & 83 / 82 & $-$1.36 \\
+Same object, partial mask (20--50\% recall) & 125 & 10.6 & 4.5 & 40 / 48 & +2.74 \\
+\midrule
+\textbf{Subtotal: same object, poor mask} & 324 & 27.6 & 9.5 & 123 / 130 & +0.59 [$-$1.17, 2.59] \\
+\midrule
+\textbf{All host low-IoU (IoU $< 0.5$)} & 1,176 & 100.0 & 52.5 & 262 / 342 & +2.99 [1.81, 4.28] \\
+\bottomrule
+\end{tabular}

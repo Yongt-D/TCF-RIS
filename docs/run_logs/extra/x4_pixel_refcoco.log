@@ -1,0 +1,32 @@
+ref 0/3811
+ref 500/3811
+ref 1000/3811
+ref 1500/3811
+ref 2000/3811
+ref 2500/3811
+ref 3000/3811
+ref 3500/3811
+ref+lavt+xdetris_rcp+xlavt_rcp|mean_prob@0.3            oIoU 76.58 mIoU 77.92 P@0.5 88.20 P@0.7 78.64 P@0.9 36.54 fixed_% 28.83 broken_% 4.57
+ref+lavt+xdetris_rcp+xlavt_rcp|mean_prob@0.35           oIoU 77.39 mIoU 78.56 P@0.5 88.41 P@0.7 79.93 P@0.9 39.89 fixed_% 29.17 broken_% 4.38
+ref+lavt+xdetris_rcp+xlavt_rcp|mean_prob@0.4            oIoU 77.98 mIoU 78.90 P@0.5 88.70 P@0.7 80.93 P@0.9 41.87 fixed_% 28.83 broken_% 4.01
+ref+lavt+xdetris_rcp+xlavt_rcp|mean_prob@0.45           oIoU 78.35 mIoU 78.94 P@0.5 88.75 P@0.7 81.37 P@0.9 43.42 fixed_% 28.15 broken_% 3.87
+ref+lavt+xdetris_rcp+xlavt_rcp|mean_prob@0.5            oIoU 78.00 mIoU 77.57 P@0.5 87.20 P@0.7 80.78 P@0.9 43.44 fixed_% 24.91 broken_% 5.22
+ref+lavt+xdetris_rcp+xlavt_rcp|mean_logit_cal           oIoU 78.55 mIoU 78.33 P@0.5 88.18 P@0.7 81.66 P@0.9 42.03 fixed_% 25.51 broken_% 4.19
+ref+lavt+xdetris_rcp+xlavt_rcp|majority                 oIoU 75.04 mIoU 73.73 P@0.5 82.76 P@0.7 76.50 P@0.9 40.47 fixed_% 19.73 broken_% 9.57
+own|own                                       oIoU 76.08 mIoU 77.29 P@0.5 89.15 P@0.7 82.86 P@0.9 29.71 fixed_% 0.00 broken_% 0.00
+ref|own                                       oIoU 77.58 mIoU 79.79 P@0.5 89.39 P@0.7 84.31 P@0.9 46.37 fixed_% 7.74 broken_% 0.66
+lavt|own                                      oIoU 72.67 mIoU 74.49 P@0.5 84.47 P@0.7 75.27 P@0.9 34.52 fixed_% 32.40 broken_% 9.19
+xdetris_rcp|own                                     oIoU 66.21 mIoU 69.48 P@0.5 79.48 P@0.7 73.16 P@0.9 25.55 fixed_% 35.12 broken_% 15.12
+xlavt_rcp|own                                     oIoU 60.94 mIoU 64.92 P@0.5 73.26 P@0.7 64.73 P@0.9 28.73 fixed_% 32.82 broken_% 21.82
+select|chosen                                 oIoU 78.53 mIoU 80.48 P@0.5 90.18 P@0.7 85.02 P@0.9 46.62 fixed_% 25.17 broken_% 1.91
+select|within_target_cal                      oIoU 79.12 mIoU 80.31 P@0.5 90.28 P@0.7 84.61 P@0.9 45.56 fixed_% 31.97 broken_% 2.62
+select|within_target_cal_switch_only          oIoU 78.61 mIoU 80.46 P@0.5 90.20 P@0.7 85.01 P@0.9 46.72 fixed_% 25.00 broken_% 1.86
+select|weighted@0                             oIoU 78.55 mIoU 78.33 P@0.5 88.18 P@0.7 81.66 P@0.9 42.03 fixed_% 25.51 broken_% 4.19
+select|weighted@0.5                           oIoU 79.52 mIoU 79.95 P@0.5 90.07 P@0.7 83.96 P@0.9 44.73 fixed_% 29.17 broken_% 2.52
+select|weighted@1                             oIoU 79.68 mIoU 80.36 P@0.5 90.33 P@0.7 84.65 P@0.9 45.38 fixed_% 29.76 broken_% 2.30
+select|weighted@2                             oIoU 79.74 mIoU 80.66 P@0.5 90.62 P@0.7 85.23 P@0.9 45.99 fixed_% 31.04 broken_% 2.12
+select|weighted@4                             oIoU 79.62 mIoU 80.80 P@0.5 90.72 P@0.7 85.48 P@0.9 46.39 fixed_% 32.23 broken_% 2.15
+select|weighted@8                             oIoU 79.52 mIoU 80.87 P@0.5 90.57 P@0.7 85.68 P@0.9 46.75 fixed_% 32.57 broken_% 2.37
+select|weighted@16                            oIoU 79.36 mIoU 80.85 P@0.5 90.53 P@0.7 85.61 P@0.9 47.03 fixed_% 32.99 broken_% 2.46
+select|weighted_cv                            oIoU 79.74 mIoU 80.66 P@0.5 90.62 P@0.7 85.23 P@0.9 45.99 fixed_% 31.04 broken_% 2.12
+wrote experiments/fusion_if/analysis/hyp_pixel_x4_refcoco_val.json

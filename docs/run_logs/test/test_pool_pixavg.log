@@ -1,0 +1,2 @@
+pooled (4 parts, 21367 sentences, 1500 images): oIoU +0.66 [+0.41, +0.92] | mIoU +1.79 [+1.62, +1.97]
+wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_pixavg.json

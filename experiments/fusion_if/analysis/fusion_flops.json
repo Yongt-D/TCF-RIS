@@ -1,0 +1,12 @@
+{
+ "batch": 1,
+ "device": "cpu",
+ "lavt_480": 397.982416896,
+ "verifier_trunk": 33.890107392,
+ "verifier_candidates_1": 16.685734912,
+ "verifier_candidates_2": 33.371469824,
+ "verifier_candidates_3": 50.057204736,
+ "verifier_text": 5.813829632,
+ "verifier_total_2_candidates": 73.075406848,
+ "verifier_total_3_candidates": 89.76114175999999
+}

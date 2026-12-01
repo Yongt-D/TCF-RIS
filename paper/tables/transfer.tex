@@ -1,0 +1,13 @@
+\begin{tabular}{lccccc}
+\toprule
+Arbiter transfer (zero-shot, image-disjoint) & oIoU $\uparrow$ & mIoU $\uparrow$ & $\Delta$ vs.\ calib.\ mean [95\% CI] & $\Delta$ vs.\ in-domain & AUROC $\uparrow$ \\
+\midrule
+RefCOCO+ $\to$ RefCOCO & 79.84 & 80.95 & +0.59 [0.30, 0.90] & $-$0.01 & 0.917 \\
+RefCOCO+ $\to$ RefCOCO (no ID) & 79.80 & 80.86 & +0.56 [0.26, 0.86] & $-$0.04 & 0.914 \\
+RefCOCO $\to$ RefCOCO+ & 71.25 & 74.27 & +0.67 [0.37, 0.99] & $-$0.05 & 0.888 \\
+RefCOCO $\to$ RefCOCO+ (no ID) & 71.15 & 74.11 & +0.58 [0.27, 0.89] & $-$0.15 & 0.886 \\
+RefCOCO (2 src) $\to$ RefCOCOg & 70.09 & 73.23 & +0.68 [0.20, 1.17] & $-$0.10 & 0.851 \\
+RefCOCO+ (2 src) $\to$ RefCOCOg & 70.17 & 73.26 & +0.76 [0.29, 1.24] & $-$0.02 & 0.848 \\
+RefCOCO (2 src, no ID) $\to$ RefCOCOg & 70.10 & 72.99 & +0.69 [0.28, 1.14] & $-$0.09 & 0.847 \\
+\bottomrule
+\end{tabular}

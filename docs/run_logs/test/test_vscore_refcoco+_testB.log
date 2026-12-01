@@ -1,0 +1,6 @@
+GPU memory cap 13.1 GiB (free 14.6 - margin 1.5)
+score ref 0/1798 (0s)
+score ref 500/1798 (17s)
+score ref 1000/1798 (33s)
+score ref 1500/1798 (49s)
+wrote experiments/fusion_if/results_verifier/VER_verifier_refcoco+_s7_refcoco+_testB.json 4889

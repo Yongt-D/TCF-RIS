@@ -1,0 +1,70 @@
+{
+ "own": "refiner_refcoco_s7_testB_per_sentence.json:pred",
+ "refined": "refiner_refcoco_s7_testB_per_sentence.json:pred",
+ "experts": [
+  "lavt=experiments/fusion_if/results_lavt/LAVT_boxes_refcoco_testB.json",
+  "xdetris_rcp=experiments/fusion_if/results_detris/DETRISx_boxes_refcoco+_on_refcoco_testB.json"
+ ],
+ "dataset": "refcoco",
+ "split": "testB",
+ "n": 5095,
+ "fit": "weights from experiments/fusion_if/analysis/arbiter_weights_tcf_refcoco.json",
+ "features": "one-hot source, confidence, #agreeing sources, mean box IoU with others, box area, conf x #agree; verifier logit, its margin over the best other candidate, softmax share",
+ "support": null,
+ "verifier": "experiments/fusion_if/results_verifier/VER_verifier_refcoco_s7_refcoco_testB.json",
+ "switched_%": 6.535819430814524,
+ "switched_by_source_%": {
+  "lavt": 3.8272816486751715,
+  "xdetris_rcp": 2.708537782139352
+ },
+ "switched_right_%": 52.25225225225225,
+ "switched_host_was_right_%": 35.43543543543544,
+ "results": {
+  "own_round1": {
+   "oIoU": 73.19360841001352,
+   "mIoU": 75.22802397303398,
+   "P@0.5": 85.29931305201177,
+   "P@0.7": 77.46810598626104,
+   "P@0.9": 34.622178606476936,
+   "fixed_%": 0.0,
+   "broken_%": 0.0
+  },
+  "own_refined": {
+   "oIoU": 74.24190980995834,
+   "mIoU": 77.24392374542765,
+   "P@0.5": 85.57409224730128,
+   "P@0.7": 78.94013738959764,
+   "P@0.9": 45.82924435721296,
+   "fixed_%": 7.74365821094793,
+   "broken_%": 1.0124252185918086
+  },
+  "select_round1": {
+   "oIoU": 75.0458479423611,
+   "mIoU": 76.72529297491431,
+   "P@0.5": 86.83022571148184,
+   "P@0.7": 78.99901864573111,
+   "P@0.9": 36.015701668302256,
+   "fixed_%": 26.43524699599466,
+   "broken_%": 2.761159687068569
+  },
+  "select_then_refine_adopt": {
+   "oIoU": 75.31926872095937,
+   "mIoU": 77.93061981664275,
+   "P@0.5": 86.59470068694799,
+   "P@0.7": 79.50932286555447,
+   "P@0.9": 46.025515210991166,
+   "fixed_%": 21.2283044058745,
+   "broken_%": 2.1398987574781407
+  },
+  "oracle_round1_choice": {
+   "oIoU": 81.84931703684487,
+   "mIoU": 82.14733909935892,
+   "P@0.5": 92.05103042198233,
+   "P@0.7": 85.20117762512267,
+   "P@0.9": 46.96761530912659,
+   "fixed_%": 45.92790387182911,
+   "broken_%": 0.0
+  }
+ }
+}
+wrote experiments/fusion_if/analysis/hyp_select_tcf_refcoco_testB.json

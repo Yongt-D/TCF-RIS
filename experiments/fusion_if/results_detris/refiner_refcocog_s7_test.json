@@ -1,0 +1,122 @@
+{
+ "name": "refiner_refcocog_s7",
+ "dataset": "refcocog",
+ "split": "test",
+ "train_args": {
+  "name": "refiner_refcocog_s7",
+  "dataset": "refcocog",
+  "fixed_gate": null,
+  "no_exchange": false,
+  "outside_gate": false,
+  "policy": "pred",
+  "global_size": 448,
+  "crop_size": 448,
+  "box_scale": 1.25,
+  "box_min": 0.2,
+  "tf_start": 0.8,
+  "tf_end": 0.1,
+  "tf_decay": 0.6,
+  "tf_jitter": 0.1,
+  "lambda_crop": 0.5,
+  "gate_bias": -4.0,
+  "epochs": 6,
+  "batch": 16,
+  "lr": 0.0001,
+  "wd": 0.01,
+  "warmup": 500,
+  "seed": 7,
+  "workers": 6,
+  "eval_split": "val",
+  "extra_eval_policies": "oracle",
+  "monitor_refs": 300,
+  "max_steps": 0,
+  "allow_test": false,
+  "out": "experiments/fusion_if/results_detris",
+  "ckpt_dir": "$TCF_CACHE_DIR/ckpt",
+  "accum": 2,
+  "eval_rows": 8,
+  "gpu_margin_gb": 1.5,
+  "conflict_g": 0.3,
+  "conflict_b": 0.2,
+  "conflict_global": "sentence"
+ },
+ "evals": {
+  "pred": {
+   "round1": {
+    "oiou": 0.6803440931478739,
+    "miou": 0.7017879839486219,
+    "prec_at": {
+     "0.5": 0.810768589877109,
+     "0.6": 0.7770256196625703,
+     "0.7": 0.714538637783795,
+     "0.8": 0.5789418871068528,
+     "0.9": 0.24682357842116226
+    },
+    "oiou_by_size": {
+     "small": 0.46276533549616833,
+     "medium": 0.66441850151641,
+     "large": 0.7745747354011964
+    }
+   },
+   "final": {
+    "oiou": 0.6922270468833048,
+    "miou": 0.7298652925578579,
+    "prec_at": {
+     "0.5": 0.8233701312226619,
+     "0.6": 0.7924390751926682,
+     "0.7": 0.7439075192668194,
+     "0.8": 0.6547594251197667,
+     "0.9": 0.38002499479275154
+    },
+    "oiou_by_size": {
+     "small": 0.48769021462476364,
+     "medium": 0.6781117300425958,
+     "large": 0.7793051088769073
+    }
+   },
+   "n_sentences": 9602,
+   "n_refs": 5023,
+   "gate_mean": 0.8795566969107697,
+   "box_side_mean": 0.5924222550850142,
+   "n_by_size": {
+    "small": 2946,
+    "medium": 5234,
+    "large": 1422
+   }
+  }
+ },
+ "detris": {
+  "checkpoint": "$DETRIS_ROOT/checkpoints/large_refcocog_u.pth",
+  "sha256": "2ca45376202dd6ba7ce9b7cbc6069a54c3c2710ce1d76abe5213547f4875a52b",
+  "config": "config/refcocog_u/DETRIS_large.yaml",
+  "source": "github.com/jiaqihuang01/DETRIS, huggingface.co/thuteam/DETRIS (official weights)"
+ },
+ "provenance": {
+  "command": [
+   "python",
+   "experiments/fusion_if/eval_detris_refiner.py",
+   "--name",
+   "refiner_refcocog_s7",
+   "--splits",
+   "test",
+   "--policies",
+   "pred",
+   "--rows",
+   "16",
+   "--allow-test",
+   "--dump-maps",
+   "$TCF_MAPS_DIR/refcocog_test/c1"
+  ],
+  "host": "gpu-host-2",
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+  "python": "3.10.18",
+  "recorded": "2026-11-30 00:29:31 +0800",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "torchvision": "0.23.0+cu128",
+  "open_clip": "3.3.0",
+  "numpy": "1.26.4"
+ }
+}

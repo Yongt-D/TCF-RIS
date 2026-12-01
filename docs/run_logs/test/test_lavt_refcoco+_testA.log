@@ -1,0 +1,11 @@
+$CONDA_PREFIX/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+$CONDA_PREFIX/lib/python3.10/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4322.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Window size 12!
+Randomly initialize Multi-modal Swin Transformer weights.
+ref 0/1975 1s
+ref 500/1975 49s
+ref 1000/1975 98s
+ref 1500/1975 147s
+[LAVT boxes refcoco+ testA] oIoU 0.6835 n=5726 -> LAVT_boxes_refcoco+_testA.json

@@ -1,0 +1,14 @@
+\begin{tabular}{lcccc}
+\toprule
+Variant & oIoU & mIoU & P@0.5 & $\Delta$ oIoU \\
+\midrule
+TCF (full) & \textbf{79.82} & 80.84 & \textbf{90.91} & +0.57 \\
+$\gamma = 0$ (calibrated mean) & 79.25 & 79.60 & 89.63 & -- \\
+$\gamma = 16$ & 79.56 & \textbf{80.98} & 90.75 & +0.31 \\
+Hard within-target & 79.54 & 80.74 & 90.80 & +0.30 \\
+No verifier & 79.51 & 80.41 & 90.45 & +0.26 \\
+No host refinement & 79.07 & 79.63 & 90.55 & +0.63 \\
+LAVT expert only & 78.64 & 80.22 & 90.01 & +0.25 \\
+Other-corpus expert only & 78.92 & 80.33 & 90.42 & +1.72 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,237 @@
+{
+ "name": "refiner_refcocog_s7",
+ "method": "DETRIS-L + second-pass refiner",
+ "dataset": "refcocog",
+ "eval_split": "val",
+ "args": {
+  "name": "refiner_refcocog_s7",
+  "dataset": "refcocog",
+  "fixed_gate": null,
+  "no_exchange": false,
+  "outside_gate": false,
+  "policy": "pred",
+  "global_size": 448,
+  "crop_size": 448,
+  "box_scale": 1.25,
+  "box_min": 0.2,
+  "tf_start": 0.8,
+  "tf_end": 0.1,
+  "tf_decay": 0.6,
+  "tf_jitter": 0.1,
+  "lambda_crop": 0.5,
+  "gate_bias": -4.0,
+  "epochs": 6,
+  "batch": 16,
+  "lr": 0.0001,
+  "wd": 0.01,
+  "warmup": 500,
+  "seed": 7,
+  "workers": 6,
+  "eval_split": "val",
+  "extra_eval_policies": "oracle",
+  "monitor_refs": 300,
+  "max_steps": 0,
+  "allow_test": false,
+  "out": "experiments/fusion_if/results_detris",
+  "ckpt_dir": "$TCF_CACHE_DIR/ckpt",
+  "accum": 2,
+  "eval_rows": 8,
+  "gpu_margin_gb": 1.5,
+  "conflict_g": 0.3,
+  "conflict_b": 0.2,
+  "conflict_global": "sentence"
+ },
+ "params_trainable": 21421571,
+ "evals": {
+  "pred": {
+   "round1": {
+    "oiou": 0.6683891158981489,
+    "miou": 0.6931009183666219,
+    "prec_at": {
+     "0.5": 0.795547385620915,
+     "0.6": 0.7634803921568627,
+     "0.7": 0.7116013071895425,
+     "0.8": 0.5812908496732027,
+     "0.9": 0.24019607843137256
+    },
+    "oiou_by_size": {
+     "small": 0.46055618415409905,
+     "medium": 0.6646916281651566,
+     "large": 0.7556158691959602
+    }
+   },
+   "final": {
+    "oiou": 0.678410858650838,
+    "miou": 0.7199345336554678,
+    "prec_at": {
+     "0.5": 0.8031045751633987,
+     "0.6": 0.775531045751634,
+     "0.7": 0.7314133986928104,
+     "0.8": 0.6437908496732027,
+     "0.9": 0.37254901960784315
+    },
+    "oiou_by_size": {
+     "small": 0.48414734278349786,
+     "medium": 0.6761846396894772,
+     "large": 0.7576573045939473
+    }
+   },
+   "n_sentences": 4896,
+   "n_refs": 2573,
+   "gate_mean": 0.8731555654011055,
+   "box_side_mean": 0.5909315091983897,
+   "n_by_size": {
+    "small": 1561,
+    "medium": 2680,
+    "large": 655
+   }
+  },
+  "oracle": {
+   "round1": {
+    "oiou": 0.6683891158981489,
+    "miou": 0.6931009183666219,
+    "prec_at": {
+     "0.5": 0.795547385620915,
+     "0.6": 0.7634803921568627,
+     "0.7": 0.7116013071895425,
+     "0.8": 0.5812908496732027,
+     "0.9": 0.24019607843137256
+    },
+    "oiou_by_size": {
+     "small": 0.46055618415409905,
+     "medium": 0.6646916281651566,
+     "large": 0.7556158691959602
+    }
+   },
+   "final": {
+    "oiou": 0.7062214813588837,
+    "miou": 0.7434158838440649,
+    "prec_at": {
+     "0.5": 0.827001633986928,
+     "0.6": 0.7969771241830066,
+     "0.7": 0.7475490196078431,
+     "0.8": 0.6546160130718954,
+     "0.9": 0.3839869281045752
+    },
+    "oiou_by_size": {
+     "small": 0.5521498560469607,
+     "medium": 0.702448850233353,
+     "large": 0.7683147598714031
+    }
+   },
+   "n_sentences": 4896,
+   "n_refs": 2573,
+   "gate_mean": 0.8646222793555781,
+   "box_side_mean": 0.5684815800316583,
+   "n_by_size": {
+    "small": 1561,
+    "medium": 2680,
+    "large": 655
+   }
+  }
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.33130941983819145,
+   "monitor_oiou_round1": 0.6461162243758215,
+   "monitor_oiou_final": 0.658291223230012,
+   "gate": 0.9670494717537566,
+   "sec": 3985.7
+  },
+  {
+   "epoch": 2,
+   "loss": 0.27247543294616566,
+   "monitor_oiou_round1": 0.6461162243758215,
+   "monitor_oiou_final": 0.6584369117225387,
+   "gate": 0.9677553125764284,
+   "sec": 3977.9
+  },
+  {
+   "epoch": 3,
+   "loss": 0.25971516456798016,
+   "monitor_oiou_round1": 0.6461162243758215,
+   "monitor_oiou_final": 0.6567070969359329,
+   "gate": 0.9622470389136765,
+   "sec": 3979.3
+  },
+  {
+   "epoch": 4,
+   "loss": 0.24784888577685973,
+   "monitor_oiou_round1": 0.6461162243758215,
+   "monitor_oiou_final": 0.661790006232411,
+   "gate": 0.9324577106171148,
+   "sec": 3988.9
+  },
+  {
+   "epoch": 5,
+   "loss": 0.23901007034931954,
+   "monitor_oiou_round1": 0.6461162243758215,
+   "monitor_oiou_final": 0.6595663394748799,
+   "gate": 0.9018384100230559,
+   "sec": 3986.7
+  },
+  {
+   "epoch": 6,
+   "loss": 0.23457590001026488,
+   "monitor_oiou_round1": 0.6461162243758215,
+   "monitor_oiou_final": 0.6604257561647094,
+   "gate": 0.8901442508386299,
+   "sec": 3982.1
+  }
+ ],
+ "train_minutes": 410.78993335564934,
+ "debug": false,
+ "detris": {
+  "checkpoint": "$DETRIS_ROOT/checkpoints/large_refcocog_u.pth",
+  "sha256": "2ca45376202dd6ba7ce9b7cbc6069a54c3c2710ce1d76abe5213547f4875a52b",
+  "config": "config/refcocog_u/DETRIS_large.yaml",
+  "source": "github.com/jiaqihuang01/DETRIS, huggingface.co/thuteam/DETRIS (official weights)"
+ },
+ "provenance": {
+  "command": [
+   "python",
+   "experiments/fusion_if/train_detris_refiner.py",
+   "--name",
+   "refiner_refcocog_s7",
+   "--dataset",
+   "refcocog",
+   "--crop-size",
+   "448",
+   "--epochs",
+   "6",
+   "--seed",
+   "7",
+   "--policy",
+   "pred",
+   "--extra-eval-policies",
+   "oracle",
+   "--conflict-g",
+   "0.3",
+   "--conflict-b",
+   "0.2",
+   "--conflict-global",
+   "sentence",
+   "--accum",
+   "2",
+   "--eval-rows",
+   "8"
+  ],
+  "host": "gpu-host-2",
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+  "python": "3.10.18",
+  "recorded": "2026-11-29 22:53:36 +0800",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "torchvision": "0.23.0+cu128",
+  "open_clip": "3.3.0",
+  "numpy": "1.26.4"
+ },
+ "conflict_modes": {
+  "N": 152197,
+  "G": 60766,
+  "B": 40381
+ }
+}

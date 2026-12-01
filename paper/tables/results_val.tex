@@ -1,0 +1,23 @@
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{2}{c}{RefCOCO val} & \multicolumn{2}{c}{RefCOCO+ val} & \multicolumn{2}{c}{RefCOCOg val}\\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7} Method & oIoU & mIoU & oIoU & mIoU & oIoU & mIoU \\
+\midrule
+Host: DETRIS-L & 76.08 & 77.29 & 67.93 & 70.92 & 66.82 & 69.30 \\
+Host + refinement & 77.58 & 79.79 & 69.01 & 73.06 & 67.84 & 72.00 \\
+LAVT (expert) & 72.67 & 74.49 & 61.97 & 65.83 & 61.68 & 63.37 \\
+DETRIS-L, other corpus (expert) & 66.21 & 69.48 & 59.68 & 64.07 & -- & -- \\
+\addlinespace[2pt]
+Probability mean ($t$ from val) & 79.24 & 79.90 & 70.37 & 72.64 & 68.58 & 69.47 \\
+Calibrated-logit mean & 79.25 & 79.60 & 70.58 & 72.04 & 69.41 & 71.15 \\
+Majority vote & 78.96 & 79.59 & 69.97 & 71.88 & 64.13 & 63.01 \\
+STAPLE & 78.79 & 79.76 & 69.65 & 72.21 & 64.85 & 64.35 \\
+Dempster--Shafer, discounted & 79.34 & 79.99 & 70.48 & 72.27 & 68.81 & 72.31 \\
+Confidence-weighted mean & 79.37 & 79.83 & 70.76 & 72.49 & 69.41 & 71.71 \\
+Logistic stacking (static weights) & 79.14 & 79.32 & 70.27 & 71.19 & 67.77 & 68.30 \\
+\addlinespace[2pt]
+Hard selection & 78.88 & 80.63 & 70.08 & 74.03 & 68.94 & 72.89 \\
+Hard within-target fusion & 79.54 & 80.74 & 70.73 & 74.03 & 69.77 & 73.04 \\
+\addlinespace[2pt]
+TCF (ours) & \textbf{79.82} & \textbf{80.84} & \textbf{71.30} & \textbf{74.09} & \textbf{70.15} & \textbf{73.17} \\
+\bottomrule
+\end{tabular}

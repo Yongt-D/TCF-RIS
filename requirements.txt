@@ -1,0 +1,10 @@
+# Reference Python 3.10 environment used for GPU training and CPU fusion analyses.
+# Install PyTorch with CUDA 12.8 first:
+#   pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+numpy==1.26.4
+open_clip_torch==3.3.0
+Pillow==11.0.0
+pycocotools==2.0.8
+scipy==1.14.1
+timm==1.0.15
+transformers==4.46.3

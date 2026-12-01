@@ -1,0 +1,5 @@
+tcf - pixavg: oIoU +1.06 [+0.74, +1.38] P<=0 0.0000 | mIoU +1.92 [+1.70, +2.16] P<=0 0.0000
+tcf - refined: oIoU +1.59 [+1.07, +2.13] P<=0 0.0000 | mIoU +0.53 [+0.22, +0.84] P<=0 0.0000
+tcf - host: oIoU +2.78 [+2.27, +3.30] P<=0 0.0000 | mIoU +3.34 [+3.03, +3.66] P<=0 0.0000
+tcf - within: oIoU +0.56 [+0.32, +0.81] P<=0 0.0000 | mIoU +0.22 [+0.07, +0.37] P<=0 0.0060
+wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_refcocog_test.json

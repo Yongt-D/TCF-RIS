@@ -1,0 +1,57 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "within_ver - pixens": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_ver_refcoco_val.json:select|within_target_cal",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_refcoco_val.json:ref+lavt+xdetris_rcp|mean_logit_cal",
+   "diff_oIoU": 0.29737224205060864,
+   "ci95": [
+    0.016297924797714917,
+    0.6013913282157901
+   ],
+   "p_le_0": 0.0205,
+   "diff_mIoU": 1.1442725389193258,
+   "ci95_mIoU": [
+    0.9266728955429488,
+    1.3535545146222494
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  },
+  "within_ver - within": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_ver_refcoco_val.json:select|within_target_cal",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_refcoco_val.json:select|within_target_cal",
+   "diff_oIoU": 0.19775160801492886,
+   "ci95": [
+    -0.037890118252754956,
+    0.43400346158437847
+   ],
+   "p_le_0": 0.049,
+   "diff_mIoU": 0.1372837054710891,
+   "ci95_mIoU": [
+    -0.004901060277950648,
+    0.2992532750023619
+   ],
+   "p_le_0_mIoU": 0.029,
+   "n_images": 1500
+  },
+  "atr_ver - atr": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_ver_refcoco_val.json:select|chosen",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_refcoco_val.json:select|chosen",
+   "diff_oIoU": 0.2077991213096153,
+   "ci95": [
+    -0.04482138278443765,
+    0.4731548884584134
+   ],
+   "p_le_0": 0.0545,
+   "diff_mIoU": 0.12009079824156882,
+   "ci95_mIoU": [
+    -0.03910160952293129,
+    0.2794364661538936
+   ],
+   "p_le_0_mIoU": 0.0725,
+   "n_images": 1500
+  }
+ }
+}

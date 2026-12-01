@@ -1,0 +1,70 @@
+{
+ "own": "refiner_refcocog_s7_test_per_sentence.json:pred",
+ "refined": "refiner_refcocog_s7_test_per_sentence.json:pred",
+ "experts": [
+  "lavt=experiments/fusion_if/results_lavt/LAVT_boxes_refcocog_test.json"
+ ],
+ "dataset": "refcocog",
+ "split": "test",
+ "n": 9602,
+ "fit": "weights from experiments/fusion_if/analysis/arbiter_weights_tcf_refcocog.json",
+ "features": "one-hot source, confidence, #agreeing sources, mean box IoU with others, box area, conf x #agree; verifier logit, its margin over the best other candidate, softmax share",
+ "support": null,
+ "verifier": "experiments/fusion_if/results_verifier/VER_verifier_refcocog_s7_refcocog_test.json",
+ "switched_%": 6.41533013955426,
+ "switched_by_source_%": {
+  "lavt": 6.41533013955426
+ },
+ "switched_right_%": 50.97402597402597,
+ "switched_host_was_right_%": 36.688311688311686,
+ "results": {
+  "own_round1": {
+   "oIoU": 68.0344093147874,
+   "mIoU": 70.17879839486218,
+   "P@0.5": 81.07685898771089,
+   "P@0.7": 71.4538637783795,
+   "P@0.9": 24.682357842116225,
+   "fixed_%": 0.0,
+   "broken_%": 0.0
+  },
+  "own_refined": {
+   "oIoU": 69.22270468833048,
+   "mIoU": 72.9865292557858,
+   "P@0.5": 82.33701312226619,
+   "P@0.7": 74.39075192668194,
+   "P@0.9": 38.00249947927515,
+   "fixed_%": 9.135938359933956,
+   "broken_%": 0.5780346820809248
+  },
+  "select_round1": {
+   "oIoU": 69.46679947037502,
+   "mIoU": 71.38324397994926,
+   "P@0.5": 82.35784211622578,
+   "P@0.7": 72.94313684649032,
+   "P@0.9": 25.94251197667153,
+   "fixed_%": 18.9873417721519,
+   "broken_%": 2.851637764932563
+  },
+  "select_then_refine_adopt": {
+   "oIoU": 70.05627665998814,
+   "mIoU": 73.55920899642125,
+   "P@0.5": 82.8473234742762,
+   "P@0.7": 75.05727973338888,
+   "P@0.9": 38.28369089772964,
+   "fixed_%": 18.27187671986791,
+   "broken_%": 2.0809248554913293
+  },
+  "oracle_round1_choice": {
+   "oIoU": 75.61205169731447,
+   "mIoU": 76.06775811371224,
+   "P@0.5": 86.79441782961884,
+   "P@0.7": 77.18183711726724,
+   "P@0.9": 32.545303061862114,
+   "fixed_%": 30.214639515685192,
+   "broken_%": 0.0
+  }
+ },
+ "weights": {
+  "loaded": "experiments/fusion_if/analysis/arbiter_weights_tcf_refcocog.json"
+ }
+}

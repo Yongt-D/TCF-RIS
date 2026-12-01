@@ -1,0 +1,148 @@
+{
+ "rule": "images: in dataset order and among expressions whose referent is not a person (COCO category 1; this avoids showing identifiable people) and whose photograph may be reused with attribution in a commercial publication (COCO licence ids in OPEN), the first case where both the host and calibrated-logit average miss the target (IoU < 0.5) and TCF (gamma = 2) repairs it (IoU >= 0.8), the first host-protection case where the host is right (IoU >= 0.8), the average collapses (IoU < 0.3) and TCF preserves it (IoU >= 0.8), the first failure where the host is right (IoU >= 0.8) and TCF is wrong (IoU < 0.5), and, for Fig. 1 and the graphical abstract, the first repair in which the three models segment three different objects (pairwise mask IoU < 0.5). Images skipped after visual inspection are listed with the reason in SKIP and in",
+ "gamma": 2.0,
+ "open_licences": {
+  "4": "CC BY 2.0",
+  "7": "no known copyright restrictions",
+  "8": "United States Government work"
+ },
+ "skipped": {},
+ "examples": [
+  {
+   "row": 0,
+   "kind": "win",
+   "ref_id": 12009,
+   "sentence_index": 0,
+   "expression": "middle carrot pointy tip facing down",
+   "image_id": 444348,
+   "category_id": 57,
+   "licence": "CC BY 2.0",
+   "flickr_url": "http://farm3.staticflickr.com/2581/3979271305_f752d74f39_z.jpg",
+   "iou_lavt": 0.935,
+   "iou_cross": 0.795,
+   "iou_host": 0.0,
+   "iou_avg": 0.347,
+   "iou_tcf": 0.87,
+   "pairwise_mask_iou": {
+    "host-lavt": 0.0,
+    "host-cross": 0.0,
+    "lavt-cross": 0.828
+   },
+   "area_px": {
+    "host": 9884,
+    "lavt": 12362,
+    "cross": 14820,
+    "avg": 4097,
+    "tcf": 10307,
+    "gt": 11791
+   },
+   "weights": {
+    "own": 0.237,
+    "lavt": 0.497,
+    "xdetris_rcp": 0.265
+   }
+  },
+  {
+   "row": 1,
+   "kind": "protect",
+   "ref_id": 13357,
+   "sentence_index": 2,
+   "expression": "banana right above free",
+   "image_id": 428109,
+   "category_id": 52,
+   "licence": "CC BY 2.0",
+   "flickr_url": "http://farm6.staticflickr.com/5459/9370853284_244f259f28_z.jpg",
+   "iou_lavt": 0.003,
+   "iou_cross": 0.002,
+   "iou_host": 0.941,
+   "iou_avg": 0.236,
+   "iou_tcf": 0.939,
+   "pairwise_mask_iou": {
+    "host-lavt": 0.003,
+    "host-cross": 0.0,
+    "lavt-cross": 0.0
+   },
+   "area_px": {
+    "host": 38568,
+    "lavt": 1887,
+    "cross": 30660,
+    "avg": 9223,
+    "tcf": 37743,
+    "gt": 39038
+   },
+   "weights": {
+    "own": 0.933,
+    "lavt": 0.0,
+    "xdetris_rcp": 0.067
+   }
+  },
+  {
+   "row": 2,
+   "kind": "failure",
+   "ref_id": 3521,
+   "sentence_index": 1,
+   "expression": "laptop front woman in blue",
+   "image_id": 542027,
+   "category_id": 73,
+   "licence": "CC BY 2.0",
+   "flickr_url": "http://farm3.staticflickr.com/2476/3881622132_f4fe892aa8_z.jpg",
+   "iou_lavt": 0.0,
+   "iou_cross": 0.0,
+   "iou_host": 0.862,
+   "iou_avg": 0.097,
+   "iou_tcf": 0.0,
+   "pairwise_mask_iou": {
+    "host-lavt": 0.0,
+    "host-cross": 0.0,
+    "lavt-cross": 0.01
+   },
+   "area_px": {
+    "host": 21415,
+    "lavt": 815,
+    "cross": 68599,
+    "avg": 2075,
+    "tcf": 68552,
+    "gt": 20302
+   },
+   "weights": {
+    "own": 0.003,
+    "lavt": 0.0,
+    "xdetris_rcp": 0.997
+   }
+  },
+  {
+   "row": "t",
+   "kind": "teaser",
+   "ref_id": 25436,
+   "sentence_index": 0,
+   "expression": "car driving in the road",
+   "image_id": 289212,
+   "category_id": 3,
+   "licence": "CC BY 2.0",
+   "flickr_url": "http://farm3.staticflickr.com/2509/4028536460_7315072de3_z.jpg",
+   "iou_lavt": 0.867,
+   "iou_cross": 0.0,
+   "iou_host": 0.0,
+   "iou_avg": 0.0,
+   "iou_tcf": 0.871,
+   "pairwise_mask_iou": {
+    "host-lavt": 0.0,
+    "host-cross": 0.0,
+    "lavt-cross": 0.0
+   },
+   "area_px": {
+    "host": 5728,
+    "lavt": 15526,
+    "cross": 12353,
+    "avg": 0,
+    "tcf": 14339,
+    "gt": 15163
+   },
+   "weights": {
+    "own": 0.019,
+    "lavt": 0.869,
+    "xdetris_rcp": 0.112
+   }
+  }
+ ]
+}

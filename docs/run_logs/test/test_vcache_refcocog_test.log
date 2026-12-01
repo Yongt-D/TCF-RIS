@@ -1,0 +1,4 @@
+GPU memory cap 9.9 GiB (free 11.4 - margin 1.5)
+cache refcocog test: 32/2600 images (2s)
+cache refcocog test: 1632/2600 images (9s)
+wrote $TCF_CACHE_DIR/verifier/refcocog_test_* : 2600 images, 20874 annotations (12s)

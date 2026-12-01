@@ -1,0 +1,30 @@
+{
+ "gflops_per_query": {
+  "pred:448:224": 1090.334547968,
+  "featzoom:448:224": 915.131219968,
+  "featzoom:504:224": 1189.080580864,
+  "pred:448:448": 1738.481364992,
+  "featzoom:448:448": 968.7666688,
+  "featzoom:602:448": 1847.3310412,
+  "featzoom:616:448": 1948.266969856
+ },
+ "batch": 1,
+ "note": "round 1 + box + crop/featzoom + second-round module",
+ "provenance": {
+  "command": [
+   "python",
+   "experiments/fusion_if/detris_refiner_flops.py"
+  ],
+  "host": "gpu-host-1",
+  "platform": "Linux-x86_64",
+  "python": "3.10.18",
+  "recorded": "2026-11-28 10:17:21 +0800",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torchvision": "0.23.0+cu128",
+  "open_clip": "3.3.0",
+  "numpy": "1.26.4"
+ }
+}

@@ -1,0 +1,18 @@
+\begin{tabular}{lcccc}
+\toprule
+\multicolumn{5}{l}{\textit{(a) Recovery of averaging failures ($\mathcal{R}$: avg $<0.5$, $\max_s\text{IoU}\ge 0.5$; $|\mathcal{R}| = 565$) and oracle controls}} \\
+System / control & oIoU & mIoU & P@0.5 & Recovery in $\mathcal{R}$ (breaks in avg $\ge 0.5$) \\
+\midrule
+Calibrated-logit mean ($\gamma = 0$) & 79.25 & 79.60 & 89.63 & 0 / 565 (0.0\%) \\
+TCF ($\gamma = 2$, learned reliabilities) & \textbf{79.84} & \textbf{80.92} & \textbf{90.93} & \textbf{193 / 565 (34.2\%)} (54, 0.56\%) \\
+Oracle-reliability pool ($y_s$ in Eq.~\eqref{eq:tcf}) & 83.38 & 83.44 & 94.83 & 564 / 565 (99.8\%) \\
+Single-source best-of-three reference (fused pool) & 84.64 & 84.83 & 94.69 & -- \\
+\midrule
+\multicolumn{5}{l}{\textit{(b) Three-stage attribution of remaining TCF failures ($n = 983$) and unrecovered $\mathcal{R}$ ($n = 372$)$^*$}} \\
+Pipeline stage & \multicolumn{2}{c}{All TCF failures ($n = 983$)} & \multicolumn{2}{c}{Unrecovered $\mathcal{R}$ ($n = 372$)} \\
+\midrule
+1. Candidate supply ($\max_s \text{IoU} < 0.5$) & \multicolumn{2}{c}{566 (57.6\%)} & \multicolumn{2}{c}{--} \\
+2. Target arbitration (top-1 arbiter wrong) & \multicolumn{2}{c}{341 (34.7\%)} & \multicolumn{2}{c}{\textbf{301 (80.9\%)}} \\
+3. Pixel pooling (top-1 right, fused $< 0.5$) & \multicolumn{2}{c}{76 (7.7\%)} & \multicolumn{2}{c}{71 (19.1\%)} \\
+\bottomrule
+\end{tabular}

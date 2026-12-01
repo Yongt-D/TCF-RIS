@@ -1,0 +1,11 @@
+\begin{tabular}{lccc}
+\toprule
+TCF minus & oIoU, 4 RefCOCO/+ test splits & mIoU, 4 RefCOCO/+ test splits & oIoU, RefCOCOg test \\
+\midrule
+Calibrated-logit mean & +0.66 [0.41, 0.92] & +1.79 [1.62, 1.97] & +1.06 [0.74, 1.38] \\
+STAPLE & +1.58 [1.26, 1.90] & +1.77 [1.56, 1.98] & +5.39 [4.72, 6.10] \\
+Dempster--Shafer, discounted & +0.71 [0.43, 0.98] & +1.57 [1.38, 1.76] & +0.81 [0.39, 1.24] \\
+Confidence-weighted mean & +0.52 [0.29, 0.76] & +1.44 [1.30, 1.60] & +0.97 [0.69, 1.28] \\
+Logistic stacking (static weights) & +0.75 [0.46, 1.07] & +2.34 [2.13, 2.55] & +2.03 [1.61, 2.47] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,58 @@
+2026-11-30 00:03:51 go
+2026-11-30 00:03:51 start refiner_refcoco+_testA
+2026-11-30 00:10:59 done refiner_refcoco+_testA: [DETRIS-Refiner eval refcoco+ testA] refiner_refcoco+_s7 pred: round1=0.7332 final=0.7488
+2026-11-30 00:10:59 start vcache_refcoco_testA
+2026-11-30 00:11:12 done vcache_refcoco_testA: wrote $TCF_CACHE_DIR/verifier/refcoco_testA_* : 750 images, 8757 annotations (6s)
+2026-11-30 00:11:12 start vcache_refcoco+_testA
+2026-11-30 00:11:25 done vcache_refcoco+_testA: wrote $TCF_CACHE_DIR/verifier/refcoco+_testA_* : 750 images, 8757 annotations (6s)
+2026-11-30 00:11:25 start refiner_refcoco+_testB
+2026-11-30 00:17:39 done refiner_refcoco+_testB: [DETRIS-Refiner eval refcoco+ testB] refiner_refcoco+_s7 pred: round1=0.6026 final=0.6117
+2026-11-30 00:17:39 start vcache_refcoco_testB
+2026-11-30 00:17:51 done vcache_refcoco_testB: wrote $TCF_CACHE_DIR/verifier/refcoco_testB_* : 750 images, 5589 annotations (5s)
+2026-11-30 00:17:51 start vcache_refcoco+_testB
+2026-11-30 00:18:04 done vcache_refcoco+_testB: wrote $TCF_CACHE_DIR/verifier/refcoco+_testB_* : 750 images, 5589 annotations (6s)
+2026-11-30 00:18:04 waiting for gpu-host-2
+2026-11-30 01:16:14 sync from gpu-host-2
+2026-11-30 01:19:09 start vscore_refcoco_testA
+2026-11-30 01:20:22 done vscore_refcoco_testA: wrote experiments/fusion_if/results_verifier/VER_verifier_refcoco_s7_refcoco_testA.json 5657
+2026-11-30 01:20:22 start vscore_refcoco+_testA
+2026-11-30 01:21:41 done vscore_refcoco+_testA: wrote experiments/fusion_if/results_verifier/VER_verifier_refcoco+_s7_refcoco+_testA.json 5726
+2026-11-30 01:21:41 start vscore_refcoco_testB
+2026-11-30 01:22:52 done vscore_refcoco_testB: wrote experiments/fusion_if/results_verifier/VER_verifier_refcoco_s7_refcoco_testB.json 5095
+2026-11-30 01:22:52 start vscore_refcoco+_testB
+2026-11-30 01:23:57 done vscore_refcoco+_testB: wrote experiments/fusion_if/results_verifier/VER_verifier_refcoco+_s7_refcoco+_testB.json 4889
+2026-11-30 01:23:57 gamma from val: refcoco 2, refcoco+ 2, refcocog 2
+2026-11-30 01:23:57 start select_refcoco_testA
+2026-11-30 01:24:02 done select_refcoco_testA: wrote experiments/fusion_if/analysis/hyp_select_tcf_refcoco_testA.json
+2026-11-30 01:24:02 start pixel_refcoco_testA
+2026-11-30 01:26:02 done pixel_refcoco_testA: wrote experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco_testA.json
+2026-11-30 01:26:02 start boot_refcoco_testA
+2026-11-30 01:26:07 done boot_refcoco_testA: wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_refcoco_testA.json
+2026-11-30 01:26:07 start select_refcoco+_testA
+2026-11-30 01:26:12 done select_refcoco+_testA: wrote experiments/fusion_if/analysis/hyp_select_tcf_refcoco+_testA.json
+2026-11-30 01:26:12 start pixel_refcoco+_testA
+2026-11-30 01:28:13 done pixel_refcoco+_testA: wrote experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testA.json
+2026-11-30 01:28:13 start boot_refcoco+_testA
+2026-11-30 01:28:18 done boot_refcoco+_testA: wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_refcoco+_testA.json
+2026-11-30 01:28:18 start select_refcoco_testB
+2026-11-30 01:28:23 done select_refcoco_testB: wrote experiments/fusion_if/analysis/hyp_select_tcf_refcoco_testB.json
+2026-11-30 01:28:23 start pixel_refcoco_testB
+2026-11-30 01:30:11 done pixel_refcoco_testB: wrote experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco_testB.json
+2026-11-30 01:30:11 start boot_refcoco_testB
+2026-11-30 01:30:15 done boot_refcoco_testB: wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_refcoco_testB.json
+2026-11-30 01:30:15 start select_refcoco+_testB
+2026-11-30 01:30:20 done select_refcoco+_testB: wrote experiments/fusion_if/analysis/hyp_select_tcf_refcoco+_testB.json
+2026-11-30 01:30:20 start pixel_refcoco+_testB
+2026-11-30 01:32:06 done pixel_refcoco+_testB: wrote experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json
+2026-11-30 01:32:06 start boot_refcoco+_testB
+2026-11-30 01:32:11 done boot_refcoco+_testB: wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_refcoco+_testB.json
+2026-11-30 01:32:11 start select_refcocog_test
+2026-11-30 01:32:18 done select_refcocog_test: wrote experiments/fusion_if/analysis/hyp_select_tcf_refcocog_test.json
+2026-11-30 01:32:18 start pixel_refcocog_test
+2026-11-30 01:35:31 done pixel_refcocog_test: wrote experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json
+2026-11-30 01:35:31 start boot_refcocog_test
+2026-11-30 01:35:36 done boot_refcocog_test: wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_refcocog_test.json
+2026-11-30 01:35:36 start pool_pixavg
+2026-11-30 01:35:51 done pool_pixavg: wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_pixavg.json
+2026-11-30 01:35:51 ALL_DONE_TEST_HOST1
+2026-11-30 01:35:51 TEST_HOST1_END rc=0

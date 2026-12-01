@@ -1,0 +1,25 @@
+\begin{tabular}{lcccccc}
+\toprule
+\multicolumn{7}{l}{\textit{(a) Minimal TCF without host refinement on test splits (oIoU / mIoU, \%)}} \\
+Split & Host: DETRIS-L & Calib.\ mean (no ref.) & Dyn.\ DS (no ref.) & Minimal TCF (no ref.) & TCF $-$ mean (oIoU) [95\% CI] & TCF $-$ mean (mIoU) \\
+\midrule
+RefCOCO testA & 78.29 / 78.97 & 80.87 / 80.26 & 81.29 / \textbf{81.51} & \textbf{81.41} / 81.46 & +0.55 [0.27, 0.84] & +1.21 [0.98, 1.45] \\
+RefCOCO testB & 73.20 / 75.23 & 74.96 / 75.00 & 75.86 / 77.37 & \textbf{76.08} / \textbf{77.38} & +1.11 [0.64, 1.63] & +2.38 [2.03, 2.75] \\
+RefCOCO+ testA & 73.32 / 75.38 & 75.17 / 75.60 & \textbf{75.80} / \textbf{77.53} & 75.71 / 77.35 & +0.54 [0.14, 0.94] & +1.75 [1.43, 2.09] \\
+RefCOCO+ testB & 60.26 / 64.77 & 62.26 / 63.73 & 63.19 / 67.00 & \textbf{63.36} / \textbf{67.10} & +1.11 [0.52, 1.70] & +3.37 [2.93, 3.85] \\
+RefCOCOg test & 68.04 / 70.18 & 69.00 / 69.71 & \textbf{70.24} / \textbf{72.15} & 70.08 / 71.87 & +1.09 [0.79, 1.39] & +2.16 [1.94, 2.40] \\
+\midrule
+\textbf{Pooled (4 RefCOCO/+ splits)} & 71.29 / 73.87 & 73.40 / 73.97 & 74.07 / \textbf{76.14} & \textbf{74.17} / 76.10 & \textbf{+0.77 [0.53, 1.04]} & \textbf{+2.13 [1.94, 2.32]} \\
+\midrule
+\multicolumn{7}{l}{\textit{(b) Multi-threshold test precision P@0.5 / P@0.7 / P@0.9 (\%, full system of Table~\ref{tab:test})}} \\
+Split & Host: DETRIS-L & Host + refinement & Calib.\ mean & TCF ($\gamma = 2$, ours) & \multicolumn{2}{c}{TCF $-$ mean ($\Delta$P@0.5 / $\Delta$P@0.7 / $\Delta$P@0.9)} \\
+\midrule
+RefCOCO testA & 91.74 / 86.53 / 27.58 & 92.01 / 87.33 / 45.36 & 92.38 / 87.70 / 43.66 & \textbf{93.32} / \textbf{89.32} / \textbf{45.66} & \multicolumn{2}{c}{+0.94 / +1.63 / +2.00} \\
+RefCOCO testB & 85.30 / 77.47 / 34.70 & 85.57 / 78.94 / 45.83 & 84.65 / 77.31 / 43.36 & \textbf{87.05} / \textbf{79.88} / \textbf{46.73} & \multicolumn{2}{c}{+2.39 / +2.57 / +3.38} \\
+RefCOCO+ testA & 87.18 / 82.26 / 26.77 & 87.86 / 83.32 / 42.80 & 87.22 / 82.22 / 40.87 & \textbf{88.81} / \textbf{84.18} / \textbf{43.33} & \multicolumn{2}{c}{+1.59 / +1.96 / +2.46} \\
+RefCOCO+ testB & 73.02 / 65.43 / 29.82 & 73.51 / 66.11 / 38.68 & 72.20 / 64.68 / 34.89 & \textbf{75.29} / \textbf{68.38} / \textbf{39.35} & \multicolumn{2}{c}{+3.09 / +3.70 / +4.46} \\
+RefCOCOg test & 81.07 / 71.45 / 24.74 & 82.34 / 74.39 / \textbf{38.04} & 80.44 / 71.20 / 34.26 & \textbf{82.76} / \textbf{75.18} / 37.33 & \multicolumn{2}{c}{+2.32 / +3.98 / +3.06} \\
+\midrule
+\textbf{Pooled (4 RefCOCO/+ splits)} & 84.70 / 78.40 / 29.57 & 85.13 / 79.40 / 43.26 & 84.54 / 78.49 / 40.83 & \textbf{86.49} / \textbf{80.90} / \textbf{43.85} & \multicolumn{2}{c}{\textbf{+1.95 / +2.41 / +3.01}} \\
+\bottomrule
+\end{tabular}

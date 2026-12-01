@@ -1,0 +1,31 @@
+2026-11-30 00:03:51 go
+2026-11-30 00:03:51 start refiner_refcoco_testA
+2026-11-30 00:10:59 done refiner_refcoco_testA: [DETRIS-Refiner eval refcoco testA] refiner_refcoco_s7 pred: round1=0.7828 final=0.7974
+2026-11-30 00:10:59 start refiner_refcoco_testB
+2026-11-30 00:17:25 done refiner_refcoco_testB: [DETRIS-Refiner eval refcoco testB] refiner_refcoco_s7 pred: round1=0.7319 final=0.7424
+2026-11-30 00:17:25 start refiner_refcocog_test
+2026-11-30 00:29:32 done refiner_refcocog_test: [DETRIS-Refiner eval refcocog test] refiner_refcocog_s7 pred: round1=0.6803 final=0.6922
+2026-11-30 00:29:32 start lavt_refcoco_testA
+2026-11-30 00:32:49 done lavt_refcoco_testA: [LAVT boxes refcoco testA] oIoU 0.7573 n=5657 -> LAVT_boxes_refcoco_testA.json
+2026-11-30 00:32:49 start xdetris_rcp_refcoco_testA
+2026-11-30 00:39:41 done xdetris_rcp_refcoco_testA: [DETRIS refcoco+ on refcoco testA] oIoU 0.7127 P@0.5 0.8543 -> DETRISx_boxes_refcoco+_on_refcoco_testA.json
+2026-11-30 00:39:41 start lavt_refcoco+_testA
+2026-11-30 00:43:02 done lavt_refcoco+_testA: [LAVT boxes refcoco+ testA] oIoU 0.6835 n=5726 -> LAVT_boxes_refcoco+_testA.json
+2026-11-30 00:43:02 start xdetris_rc_refcoco+_testA
+2026-11-30 00:49:57 done xdetris_rc_refcoco+_testA: [DETRIS refcoco on refcoco+ testA] oIoU 0.6665 P@0.5 0.8191 -> DETRISx_boxes_refcoco_on_refcoco+_testA.json
+2026-11-30 00:49:57 start lavt_refcoco_testB
+2026-11-30 00:52:56 done lavt_refcoco_testB: [LAVT boxes refcoco testB] oIoU 0.6867 n=5095 -> LAVT_boxes_refcoco_testB.json
+2026-11-30 00:52:56 start xdetris_rcp_refcoco_testB
+2026-11-30 00:59:08 done xdetris_rcp_refcoco_testB: [DETRIS refcoco+ on refcoco testB] oIoU 0.5834 P@0.5 0.7070 -> DETRISx_boxes_refcoco+_on_refcoco_testB.json
+2026-11-30 00:59:08 start lavt_refcoco+_testB
+2026-11-30 01:02:03 done lavt_refcoco+_testB: [LAVT boxes refcoco+ testB] oIoU 0.5497 n=4889 -> LAVT_boxes_refcoco+_testB.json
+2026-11-30 01:02:03 start xdetris_rc_refcoco+_testB
+2026-11-30 01:08:03 done xdetris_rc_refcoco+_testB: [DETRIS refcoco on refcoco+ testB] oIoU 0.5039 P@0.5 0.6292 -> DETRISx_boxes_refcoco_on_refcoco+_testB.json
+2026-11-30 01:08:03 start lavt_refcocog_test
+2026-11-30 01:13:53 done lavt_refcocog_test: [LAVT boxes refcocog test] oIoU 0.6224 n=9602 -> LAVT_boxes_refcocog_test.json
+2026-11-30 01:13:53 start vcache_refcocog_test
+2026-11-30 01:14:11 done vcache_refcocog_test: wrote $TCF_CACHE_DIR/verifier/refcocog_test_* : 2600 images, 20874 annotations (12s)
+2026-11-30 01:14:11 start vscore_refcocog_test
+2026-11-30 01:15:38 done vscore_refcocog_test: wrote experiments/fusion_if/results_verifier/VER_verifier_refcocog_s7_refcocog_test.json 9602
+2026-11-30 01:15:38 ALL_DONE_TEST_HOST2
+2026-11-30 01:15:38 TEST_HOST2_END rc=0

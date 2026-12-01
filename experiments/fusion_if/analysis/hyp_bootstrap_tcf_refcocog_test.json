@@ -1,0 +1,74 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "tcf - pixavg": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:ref+lavt|mean_logit_cal",
+   "diff_oIoU": 1.055137456186872,
+   "ci95": [
+    0.7398073221443361,
+    1.380772131841542
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.9176668548753077,
+   "ci95_mIoU": [
+    1.6959939792588337,
+    2.157011594790728
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  },
+  "tcf - refined": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcocog_test.json:own_refined",
+   "diff_oIoU": 1.5939213590836387,
+   "ci95": [
+    1.0728912936846289,
+    2.1261119089569167
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 0.5310394244361398,
+   "ci95_mIoU": [
+    0.21760294321201762,
+    0.8383586807876775
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  },
+  "tcf - host": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcocog_test.json:own_round1",
+   "diff_oIoU": 2.78221673262673,
+   "ci95": [
+    2.274508410896713,
+    3.2951949261440245
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 3.338770285359742,
+   "ci95_mIoU": [
+    3.029654367430768,
+    3.6602631776478285
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 2600
+  },
+  "tcf - within": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_test.json:select|within_target_cal",
+   "diff_oIoU": 0.5647291173218272,
+   "ci95": [
+    0.3182820174078574,
+    0.8088048460030269
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 0.21603985322304445,
+   "ci95_mIoU": [
+    0.06501824811203083,
+    0.36866728315977515
+   ],
+   "p_le_0_mIoU": 0.006,
+   "n_images": 2600
+  }
+ }
+}

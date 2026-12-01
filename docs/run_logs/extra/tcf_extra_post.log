@@ -1,0 +1,27 @@
+2026-11-30 03:44:22 go
+pooled (4 parts, 21367 sentences, 1500 images): oIoU +0.66 [+0.41, +0.92] | mIoU +1.79 [+1.62, +1.97]
+wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_rule_mean_logit_cal.json
+pooled (4 parts, 21367 sentences, 1500 images): oIoU +1.58 [+1.26, +1.90] | mIoU +1.77 [+1.56, +1.98]
+wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_rule_staple.json
+pooled (4 parts, 21367 sentences, 1500 images): oIoU +0.71 [+0.43, +0.98] | mIoU +1.57 [+1.38, +1.76]
+wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_rule_ds_discount.json
+pooled (4 parts, 21367 sentences, 1500 images): oIoU +0.52 [+0.29, +0.76] | mIoU +1.44 [+1.30, +1.60]
+wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_rule_conf_weighted.json
+pooled (4 parts, 21367 sentences, 1500 images): oIoU +0.75 [+0.46, +1.07] | mIoU +2.34 [+2.13, +2.55]
+wrote experiments/fusion_if/analysis/hyp_bootstrap_pool_tcf_test_rule_static_lr.json
+tcf - mean_logit_cal: oIoU +1.06 [+0.74, +1.38] P<=0 0.0000 | mIoU +1.92 [+1.70, +2.16] P<=0 0.0000
+tcf - staple: oIoU +5.39 [+4.72, +6.10] P<=0 0.0000 | mIoU +8.74 [+8.22, +9.27] P<=0 0.0000
+tcf - ds_discount: oIoU +0.81 [+0.39, +1.24] P<=0 0.0005 | mIoU +0.28 [+0.02, +0.54] P<=0 0.0145
+tcf - conf_weighted: oIoU +0.97 [+0.69, +1.28] P<=0 0.0000 | mIoU +1.42 [+1.21, +1.63] P<=0 0.0000
+tcf - static_lr: oIoU +2.03 [+1.61, +2.47] P<=0 0.0000 | mIoU +4.26 [+3.93, +4.61] P<=0 0.0000
+wrote experiments/fusion_if/analysis/hyp_bootstrap_tcf_rules_refcocog_test.json
+confonly     AUROC 0.816 | AUROC(disagree) 0.759 | ECE 0.039 | Brier 0.097 | top-target acc 94.81%
+agreeonly    AUROC 0.867 | AUROC(disagree) 0.704 | ECE 0.024 | Brier 0.089 | top-target acc 94.77%
+veronly      AUROC 0.766 | AUROC(disagree) 0.682 | ECE 0.048 | Brier 0.103 | top-target acc 93.88%
+nover        AUROC 0.912 | AUROC(disagree) 0.810 | ECE 0.027 | Brier 0.075 | top-target acc 95.48%
+full         AUROC 0.917 | AUROC(disagree) 0.833 | ECE 0.027 | Brier 0.072 | top-target acc 95.72%
+wrote experiments/fusion_if/analysis/hyp_reliability_refcoco_val.json
+tables: ['ablation.tex', 'bootstrap_test.tex', 'compute.tex', 'numbers.tex', 'patterns.tex', 'qual_rows.tex', 'reliability.tex', 'results_test.tex', 'results_val.tex', 'robustness.tex', 'rules_pooled.tex', 'verdict.tex']
+data: ['gamma_refcoco_val.dat', 'gamma_refcocog_val.dat', 'gamma_refcocop_val.dat', 'reliability_refcoco_val_confonly.dat', 'reliability_refcoco_val_full.dat', 'sens_l2.dat', 'sens_thr.dat']
+2026-11-30 03:45:48 ALL_DONE_POST
+2026-11-30 03:45:48 POST_END rc=0

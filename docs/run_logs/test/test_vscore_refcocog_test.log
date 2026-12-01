@@ -1,0 +1,13 @@
+GPU memory cap 9.9 GiB (free 11.4 - margin 1.5)
+score ref 0/5023 (0s)
+score ref 500/5023 (8s)
+score ref 1000/5023 (16s)
+score ref 1500/5023 (24s)
+score ref 2000/5023 (32s)
+score ref 2500/5023 (40s)
+score ref 3000/5023 (48s)
+score ref 3500/5023 (57s)
+score ref 4000/5023 (65s)
+score ref 4500/5023 (73s)
+score ref 5000/5023 (81s)
+wrote experiments/fusion_if/results_verifier/VER_verifier_refcocog_s7_refcocog_test.json 9602

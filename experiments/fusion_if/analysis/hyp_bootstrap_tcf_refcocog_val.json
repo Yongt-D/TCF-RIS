@@ -1,0 +1,74 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "tcf - pixavg": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_val.json:ref+lavt|mean_logit_cal",
+   "diff_oIoU": 0.7430750771956096,
+   "ci95": [
+    0.313701782600975,
+    1.1982238130158511
+   ],
+   "p_le_0": 0.001,
+   "diff_mIoU": 2.0204495054790854,
+   "ci95_mIoU": [
+    1.7186965721272252,
+    2.346540315236666
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1300
+  },
+  "tcf - within": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_val.json:select|within_target_cal",
+   "diff_oIoU": 0.3830586209473963,
+   "ci95": [
+    0.04884466830724438,
+    0.7151299138181295
+   ],
+   "p_le_0": 0.014,
+   "diff_mIoU": 0.13053288165074123,
+   "ci95_mIoU": [
+    -0.06797781712444535,
+    0.33582387564100297
+   ],
+   "p_le_0_mIoU": 0.0955,
+   "n_images": 1300
+  },
+  "tcf - refined": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcocog_val.json:own_refined",
+   "diff_oIoU": 2.314815081071131,
+   "ci95": [
+    1.608982055874639,
+    3.022070738179169
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.1774427088276942,
+   "ci95_mIoU": [
+    0.733208549274076,
+    1.6074487068734706
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1300
+  },
+  "tcf - host": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcocog_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcocog_val.json:own_round1",
+   "diff_oIoU": 3.3307441519643155,
+   "ci95": [
+    2.6547866013062777,
+    4.0318420685223835
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 3.875332862368391,
+   "ci95_mIoU": [
+    3.4212958993638884,
+    4.325339576912589
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1300
+  }
+ }
+}

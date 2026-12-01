@@ -1,0 +1,74 @@
+{
+ "draws": 2000,
+ "unit": "image",
+ "pairs": {
+  "tcf - pixavg": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_val.json:ref+lavt+xdetris_rc|mean_logit_cal",
+   "diff_oIoU": 0.7185745433392454,
+   "ci95": [
+    0.43216884991996996,
+    1.0161408717268485
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 2.04947502634811,
+   "ci95_mIoU": [
+    1.803443529830771,
+    2.2923509831496807
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  },
+  "tcf - within": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_val.json:select|within_target_cal",
+   "diff_oIoU": 0.565727879250344,
+   "ci95": [
+    0.27153438466207186,
+    0.8417205914496476
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 0.06312356592030655,
+   "ci95_mIoU": [
+    -0.12475953593082516,
+    0.23819159296244308
+   ],
+   "p_le_0_mIoU": 0.2525,
+   "n_images": 1500
+  },
+  "tcf - refined": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcoco+_val.json:own_refined",
+   "diff_oIoU": 2.287668423997413,
+   "ci95": [
+    1.702265483607137,
+    2.894034230111277
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 1.026629391491174,
+   "ci95_mIoU": [
+    0.6706174276080866,
+    1.4061391565279215
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  },
+  "tcf - host": {
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_val.json:select|weighted_cv",
+   "b": "experiments/fusion_if/analysis/hyp_choice_tcf_refcoco+_val.json:own_round1",
+   "diff_oIoU": 3.3651102434985924,
+   "ci95": [
+    2.7638070882664723,
+    3.9599670515651324
+   ],
+   "p_le_0": 0.0,
+   "diff_mIoU": 3.1736985540923883,
+   "ci95_mIoU": [
+    2.788069790711675,
+    3.5700967488863444
+   ],
+   "p_le_0_mIoU": 0.0,
+   "n_images": 1500
+  }
+ }
+}

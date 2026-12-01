@@ -1,0 +1,123 @@
+{
+ "batch": 1,
+ "gpu": "NVIDIA GeForce RTX 3080 Ti",
+ "n_warm": 10,
+ "n_run": 100,
+ "components": {
+  "host_round1_448": {
+   "min_ms": 52.7089131064713,
+   "p25_ms": 52.863390650600195,
+   "median_ms": 52.96576162800193,
+   "p75_ms": 53.11250267550349,
+   "mean_ms": 53.06801590602845,
+   "std_ms": 0.2939175846131236,
+   "p90_ms": 53.569832211360335,
+   "peak_vram_mb": 1807.4765625,
+   "n_run": 100
+  },
+  "host_refined_448": {
+   "min_ms": 109.57351420074701,
+   "p25_ms": 110.12949154246598,
+   "median_ms": 110.27578264474869,
+   "p75_ms": 110.75167672242969,
+   "mean_ms": 111.03169473353773,
+   "std_ms": 4.147531416919767,
+   "p90_ms": 111.72216581180692,
+   "peak_vram_mb": 1812.28857421875,
+   "n_run": 100
+  },
+  "expert_lavt_480": {
+   "min_ms": 27.34726294875145,
+   "p25_ms": 27.48465572949499,
+   "median_ms": 27.499320451170206,
+   "p75_ms": 27.518030139617622,
+   "mean_ms": 27.54574305843562,
+   "std_ms": 0.13674626308469967,
+   "p90_ms": 27.763227047398686,
+   "peak_vram_mb": 1078.8427734375,
+   "n_run": 100
+  },
+  "verifier_3cand_full": {
+   "min_ms": 10.119583923369646,
+   "p25_ms": 10.131384711712599,
+   "median_ms": 10.135403834283352,
+   "p75_ms": 10.169325047172606,
+   "mean_ms": 10.153985153883696,
+   "std_ms": 0.035495824059760685,
+   "p90_ms": 10.185583354905248,
+   "peak_vram_mb": 1033.93701171875,
+   "n_run": 100
+  },
+  "verifier_2cand_full": {
+   "min_ms": 9.242695290595293,
+   "p25_ms": 9.282925282604992,
+   "median_ms": 9.292912669479847,
+   "p75_ms": 9.296436561271548,
+   "mean_ms": 9.296204056590796,
+   "std_ms": 0.04321148529983711,
+   "p90_ms": 9.310061344876885,
+   "peak_vram_mb": 1034.09521484375,
+   "n_run": 100
+  },
+  "verifier_3cand_cached_trunk": {
+   "min_ms": 7.845262996852398,
+   "p25_ms": 7.862517144531012,
+   "median_ms": 7.868871791288257,
+   "p75_ms": 7.907349383458495,
+   "mean_ms": 7.882321970537305,
+   "std_ms": 0.028134282303437053,
+   "p90_ms": 7.9143996350467205,
+   "peak_vram_mb": 930.29736328125,
+   "n_run": 100
+  },
+  "cpu_arbiter_and_fusion": {
+   "median_ms": 1.6480651684105396,
+   "mean_ms": 1.6366409044712782,
+   "std_ms": 0.3118937947463231,
+   "n_run": 200
+  }
+ },
+ "provenance": {
+  "command": [
+   "python",
+   "experiments/fusion_if/bench_latency.py",
+   "--n-warm",
+   "10",
+   "--n-run",
+   "100",
+   "--n-cpu",
+   "200",
+   "--maps-root",
+   "$TCF_MAPS_DIR/refcoco_val",
+   "--ckpt-dir",
+   "$TCF_CACHE_DIR/ckpt",
+   "--ver-ckpt",
+   "$TCF_CACHE_DIR/verifier/verifier_refcocog_s7.pt",
+   "--out",
+   "experiments/fusion_if/analysis/fusion_latency.json"
+  ],
+  "host": "gpu-host-2",
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+  "python": "3.10.18",
+  "recorded": "2026-11-30 17:00:07 +0800",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "torchvision": "0.23.0+cu128",
+  "open_clip": "3.3.0",
+  "numpy": "1.26.4"
+ },
+ "totals_median_ms": {
+  "host_round1": 52.96576162800193,
+  "host_refined": 110.27578264474869,
+  "pixavg_3src_sequential": 192.38892989233136,
+  "tcf_3src_sequential": 202.5243337266147,
+  "tcf_3src_parallel_models": 122.05925164744258,
+  "tcf_2src_sequential": 148.71608093380928,
+  "tcf_2src_parallel_models": 121.21676048263907,
+  "tcf_over_avg_seq_pct": 5.268184525978461,
+  "tcf_over_host_seq_ratio": 3.82368397058118,
+  "tcf_over_host_par_ratio": 2.3044934670195003
+ }
+}

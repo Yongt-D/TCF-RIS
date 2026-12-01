@@ -1,0 +1,249 @@
+{
+ "yz93/LAVT-RIS": {
+  "stars": 236,
+  "created": "2021-12-02",
+  "pushed": "2023-04-13",
+  "size_kb": 7119,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "args.py",
+   "demo_inference.py",
+   "test.py",
+   "train.py",
+   "transforms.py",
+   "utils.py",
+   "lib"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "DerrickWang005/CRIS.pytorch": {
+  "stars": 283,
+  "created": "2022-06-01",
+  "pushed": "2024-06-09",
+  "size_kb": 24245,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "test.py",
+   "train.py",
+   "engine",
+   "model",
+   "tools",
+   "utils"
+  ],
+  "readme_mentions_weights": false,
+  "readme_coming_soon": false
+ },
+ "henghuiding/ReLA": {
+  "stars": 687,
+  "created": "2023-03-11",
+  "pushed": "2025-11-26",
+  "size_kb": 2130,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "train_net.py",
+   "configs",
+   "datasets",
+   "tools"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "SooLab/CGFormer": {
+  "stars": 52,
+  "created": "2023-03-24",
+  "pushed": "2024-04-17",
+  "size_kb": 1678,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "test.py",
+   "train.py",
+   "engine",
+   "model",
+   "tools",
+   "utils"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "amazon-science/polygon-transformer": {
+  "stars": 165,
+  "created": "2023-05-12",
+  "pushed": "2023-07-19",
+  "size_kb": 172485,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "app.py",
+   "demo.py",
+   "evaluate.py",
+   "train.py",
+   "trainer.py",
+   "models",
+   "utils"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "kkakkkka/ETRIS": {
+  "stars": 153,
+  "created": "2023-03-14",
+  "pushed": "2026-10-10",
+  "size_kb": 5909,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "test.py",
+   "train.py",
+   "engine",
+   "model",
+   "tools",
+   "utils"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "jiaqihuang01/DETRIS": {
+  "stars": 86,
+  "created": "2024-12-25",
+  "pushed": "2025-05-21",
+  "size_kb": 3313,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "demo.py",
+   "test.py",
+   "train.py",
+   "engine",
+   "model",
+   "tools",
+   "utils"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "yxchng/mask-grounding": {
+  "stars": 29,
+  "created": "2024-05-30",
+  "pushed": "2024-07-22",
+  "size_kb": 6181,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "args.py",
+   "test.py",
+   "transforms.py",
+   "utils.py",
+   "lib"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "NastrondAd/BarLeRIa": {
+  "stars": 10,
+  "created": "2024-03-12",
+  "pushed": "2024-05-18",
+  "size_kb": 5931,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "flow.py",
+   "snf.py",
+   "test.py",
+   "train.py",
+   "engine",
+   "model",
+   "tools",
+   "utils"
+  ],
+  "readme_mentions_weights": false,
+  "readme_coming_soon": false
+ },
+ "yyh-rain-song/ReMamber": {
+  "stars": 47,
+  "created": "2024-05-27",
+  "pushed": "2024-07-11",
+  "size_kb": 1787,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "engine.py",
+   "main.py",
+   "utils.py",
+   "model"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "henghuiding/Vision-Language-Transformer": {
+  "stars": 364,
+  "created": "2021-07-23",
+  "pushed": "2022-01-07",
+  "size_kb": 330,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "executor.py",
+   "vlt.py",
+   "model"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "toggle1995/RIS-DMMI": {
+  "stars": 47,
+  "created": "2023-07-25",
+  "pushed": "2023-10-03",
+  "size_kb": 6026,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "args.py",
+   "test.py",
+   "train.py",
+   "transforms.py",
+   "utils.py",
+   "lib"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "lsa1997/CARIS": {
+  "stars": 30,
+  "created": "2023-08-01",
+  "pushed": "2024-11-28",
+  "size_kb": 7637,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "args.py",
+   "criterion.py",
+   "eval.py",
+   "train.py",
+   "transforms.py",
+   "utils.py",
+   "model"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ },
+ "seanzhuh/SeqTR": {
+  "stars": 144,
+  "created": "2022-03-30",
+  "pushed": "2024-10-30",
+  "size_kb": 3632,
+  "fork": false,
+  "archived": false,
+  "code_entries": [
+   "setup.py",
+   "configs",
+   "tools"
+  ],
+  "readme_mentions_weights": true,
+  "readme_coming_soon": false
+ }
+}

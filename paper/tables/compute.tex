@@ -1,0 +1,16 @@
+\begin{tabular}{lccc}
+\toprule
+Component & GFLOPs / expr. $\downarrow$ & Latency (ms) $\downarrow$ & Peak VRAM (GiB) $\downarrow$ \\
+\midrule
+Host DETRIS-L, round 1 (448 px) & 830 & 53.0 & 1.77 \\
+Host + refinement (two rounds) & 1738 & 110.3 & 1.77 \\
+Expert: DETRIS-L, other corpus (448 px) & 830 & 53.0 & 1.77 \\
+Expert: LAVT (480 px) & 398 & 27.5 & 1.05 \\
+Verifier (3 candidates, 336 px) & 90 & 10.1 & 1.01 \\
+Arbiter + pixel fusion (CPU) & $<$0.01 & 1.6 & -- \\
+\midrule
+Calibrated-logit mean (sequential) & 2966 & 192.4 & 4.59$^*$ \\
+TCF (sequential) & 3056 & 202.5 & 5.60$^*$ \\
+TCF (parallel models + verifier) & 3056 & 122.1$^\dagger$ & 5.60$^*$ \\
+\bottomrule
+\end{tabular}

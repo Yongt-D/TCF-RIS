@@ -1,0 +1,52 @@
+{
+ "draws": 2000,
+ "unit": "image (pooled across parts)",
+ "parts": [
+  {
+   "dataset": "refcoco",
+   "split": "testA",
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco_testA.json@select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcoco_testA.json@staple",
+   "n": 5657,
+   "diff_oIoU": 1.0762698873082233
+  },
+  {
+   "dataset": "refcoco",
+   "split": "testB",
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco_testB.json@select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcoco_testB.json@staple",
+   "n": 5095,
+   "diff_oIoU": 1.9083477079360867
+  },
+  {
+   "dataset": "refcoco+",
+   "split": "testA",
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testA.json@select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcoco+_testA.json@staple",
+   "n": 5726,
+   "diff_oIoU": 1.171923828018262
+  },
+  {
+   "dataset": "refcoco+",
+   "split": "testB",
+   "a": "experiments/fusion_if/analysis/hyp_pixel_tcf_refcoco+_testB.json@select|weighted@2",
+   "b": "experiments/fusion_if/analysis/hyp_fusionbase_refcoco+_testB.json@staple",
+   "n": 4889,
+   "diff_oIoU": 2.138787536097775
+  }
+ ],
+ "n_sentences": 21367,
+ "n_images": 1500,
+ "diff_oIoU": 1.575897268842319,
+ "ci95": [
+  1.26240307476321,
+  1.9020140015973546
+ ],
+ "p_le_0": 0.0,
+ "diff_mIoU": 1.7719602853862246,
+ "ci95_mIoU": [
+  1.5569169608659899,
+  1.975612721659406
+ ],
+ "p_le_0_mIoU": 0.0
+}

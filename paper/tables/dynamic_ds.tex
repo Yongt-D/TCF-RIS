@@ -1,0 +1,13 @@
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{2}{c}{RefCOCO val} & \multicolumn{2}{c}{RefCOCO+ val} & \multicolumn{2}{c}{RefCOCOg val}\\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7} Combination rule & oIoU & mIoU & oIoU & mIoU & oIoU & mIoU \\
+\midrule
+Calibrated-logit mean ($\gamma = 0$) & 79.25 & 79.60 & 70.58 & 72.04 & 69.41 & 71.15 \\
+Dempster--Shafer, static ($\alpha_s = \text{P@0.5}$) & 79.34 & 79.99 & 70.48 & 72.27 & 68.81 & 72.31 \\
+\addlinespace[2pt]
+Dempster--Shafer, dynamic ($\alpha_s = \sigma(z_s)$) & 79.80 & 80.96 & 71.14 & 74.20 & 70.17 & \textbf{73.41} \\
+Dempster--Shafer, dynamic ($\alpha_s = \sigma(z_s)^2$) & 79.72 & \textbf{81.02} & 71.06 & \textbf{74.44} & 70.08 & 73.40 \\
+Linear probability pool ($w_s \propto \sigma(z_s)^2$) & 79.73 & 81.01 & 71.09 & 74.41 & 70.10 & 73.40 \\
+TCF logarithmic pool ($\gamma = 2$, ours) & \textbf{79.84} & 80.92 & \textbf{71.30} & 74.31 & \textbf{70.19} & 73.28 \\
+\bottomrule
+\end{tabular}
